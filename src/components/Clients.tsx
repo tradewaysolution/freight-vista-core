@@ -12,6 +12,8 @@ import distil9Logo from '@/assets/clients/distil9-logo.png';
 import zielinskiRozenLogo from '@/assets/clients/zielinski-rozen-logo.png';
 import staritskyLevitskyLogo from '@/assets/clients/staritsky-levitsky-logo.png';
 import clubMateLogo from '@/assets/clients/club-mate-logo.png';
+import mcconnellsLogo from '@/assets/clients/mcconnells-logo.jpg';
+import fercullenLogo from '@/assets/clients/fercullen-logo.jpg';
 
 interface Client {
   name: string;
@@ -34,6 +36,14 @@ const clients: Client[] = [
   {
     name: 'Club Mate',
     logo: clubMateLogo,
+  },
+  {
+    name: "McConnell's Irish Whisky",
+    logo: mcconnellsLogo,
+  },
+  {
+    name: 'Fercullen Irish Whiskey',
+    logo: fercullenLogo,
   },
 ];
 
