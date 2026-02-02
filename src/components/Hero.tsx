@@ -1,23 +1,38 @@
 import React from 'react';
-import { ArrowRight, Play } from 'lucide-react';
+import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import heroMapImage from '@/assets/hero-map-europe-ukraine.jpg';
 
 const Hero: React.FC = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+
+  const scrollToQuote = () => {
+    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  const scrollToServices = () => {
+    document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
+  };
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
-        <img
-          src={heroMapImage}
-          alt="Futuristic map of Europe with Ukraine connections"
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
           className="w-full h-full object-cover"
-        />
-        {/* Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-navy/90 via-navy/80 to-navy-light/70" />
+          poster="https://images.pexels.com/videos/17899033/pexels-photo-17899033.jpeg"
+        >
+          <source 
+            src="https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4" 
+            type="video/mp4" 
+          />
+        </video>
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-black/50" />
         
         {/* Subtle grid pattern */}
         <div 
@@ -37,12 +52,12 @@ const Hero: React.FC = () => {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-8 animate-fade-up">
             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             <span className="text-sm text-white/90 font-medium">
-              {t('nav.services')} • 24/7
+              {language === 'ua' ? 'FTL LTL Україна ↔ Європа' : 'FTL LTL Ukraine ↔ Europe'} • 24/7
             </span>
           </div>
 
-          {/* Main Heading */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
+          {/* Main Heading - SEO optimized */}
+          <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
             {t('hero.title')}
           </h1>
 
@@ -55,6 +70,7 @@ const Hero: React.FC = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-up delay-300">
             <Button
               size="lg"
+              onClick={scrollToQuote}
               className="bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-6 text-lg shadow-glow group"
             >
               {t('hero.cta')}
@@ -63,9 +79,10 @@ const Hero: React.FC = () => {
             <Button
               variant="outline"
               size="lg"
+              onClick={scrollToServices}
               className="border-white/30 text-white bg-white/10 hover:bg-white/20 backdrop-blur-sm px-8 py-6 text-lg"
             >
-              <Play className="mr-2 h-5 w-5" />
+              <MessageCircle className="mr-2 h-5 w-5" />
               {t('hero.cta.secondary')}
             </Button>
           </div>
