@@ -16,58 +16,60 @@ export const translations: Translations = {
   'nav.about': { en: 'About', ua: 'Про нас' },
   'nav.contact': { en: 'Contact', ua: 'Контакти' },
   
-  // Hero
-  'hero.title': { en: 'Your Reliable Path in Logistics', ua: 'Ваш надійний шлях у логістиці' },
-  'hero.subtitle': { en: 'Global freight solutions with precision and care. We deliver excellence across continents.', ua: 'Глобальні вантажні рішення з точністю та турботою. Ми доставляємо досконалість на всі континенти.' },
-  'hero.cta': { en: 'Get a Quote', ua: 'Отримати пропозицію' },
+  // Hero - Updated for Google Ads relevance
+  'hero.title': { 
+    en: 'FTL LTL Freight Ukraine ↔ Europe | Alcohol from Ireland + Excise in Poland', 
+    ua: 'Доставка FTL LTL Україна ↔ Європа | Алкоголь з Ірландії + акциз у Польщі' 
+  },
+  'hero.subtitle': { 
+    en: 'Professional freight forwarding services between Ukraine and Europe. Specialized in alcohol logistics with excise stamping in Poland.', 
+    ua: 'Професійні послуги вантажних перевезень між Україною та Європою. Спеціалізація на логістиці алкоголю з акцизним маркуванням у Польщі.' 
+  },
+  'hero.cta': { en: 'Get Quote', ua: 'Отримати розрахунок' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
   
   // Services
   'services.title': { en: 'Our Services', ua: 'Наші послуги' },
-  'services.subtitle': { en: 'Comprehensive logistics solutions tailored to your needs', ua: 'Комплексні логістичні рішення, адаптовані до ваших потреб' },
-  'services.road.title': { en: 'Road Freight', ua: 'Автоперевезення' },
-  'services.road.desc': { en: 'Reliable ground transportation across Europe and beyond. Full and partial load options available.', ua: 'Надійні наземні перевезення по Європі та за її межами. Доступні повні та часткові завантаження.' },
-  'services.sea.title': { en: 'Sea Freight', ua: 'Морські перевезення' },
-  'services.sea.desc': { en: 'Cost-effective ocean shipping for large cargo volumes. FCL and LCL services worldwide.', ua: 'Економічно ефективні морські перевезення для великих обсягів вантажу. Послуги FCL та LCL по всьому світу.' },
-  'services.air.title': { en: 'Air Freight', ua: 'Авіаперевезення' },
-  'services.air.desc': { en: 'Fast and secure air cargo solutions for time-sensitive shipments to any destination.', ua: 'Швидкі та безпечні авіаперевезення для термінових вантажів у будь-який пункт призначення.' },
-  'services.rail.title': { en: 'Railway Freight', ua: 'Залізничні перевезення' },
-  'services.rail.desc': { en: 'Efficient rail transport for heavy cargo across Europe and Asia. Eco-friendly and cost-effective solution.', ua: 'Ефективні залізничні перевезення важких вантажів по Європі та Азії. Екологічне та економічне рішення.' },
+  'services.subtitle': { en: 'Comprehensive logistics solutions for Ukraine-Europe freight', ua: 'Комплексні логістичні рішення для вантажів Україна-Європа' },
+  'services.road.title': { en: 'FTL/LTL Road Freight', ua: 'FTL/LTL Автоперевезення' },
+  'services.road.desc': { en: 'Full and partial truck load transportation Ukraine ↔ Europe. Reliable ground freight forwarding services.', ua: 'Повні та часткові завантаження Україна ↔ Європа. Надійні послуги автоперевезень.' },
   'services.warehouse.title': { en: 'Warehousing', ua: 'Складські послуги' },
-  'services.warehouse.desc': { en: 'Modern storage facilities with inventory management and distribution services.', ua: 'Сучасні складські приміщення з управлінням запасами та послугами дистрибуції.' },
+  'services.warehouse.desc': { en: 'Modern storage facilities with inventory management and distribution services in Poland and Ukraine.', ua: 'Сучасні складські приміщення з управлінням запасами та послугами дистрибуції в Польщі та Україні.' },
   'services.customs.title': { en: 'Customs Clearance', ua: 'Митне оформлення' },
-  'services.customs.desc': { en: 'Expert customs brokerage services ensuring smooth border crossings and compliance.', ua: 'Професійні брокерські послуги для безперешкодного перетину кордону та дотримання вимог.' },
-  'services.excise.title': { en: 'Excise Stamping & Labeling', ua: 'Акцизне маркування' },
-  'services.excise.desc': { en: 'Professional excise stamp and labeling services for alcoholic beverages, ensuring full compliance with import, export, and distribution regulations.', ua: 'Професійні послуги акцизного маркування для алкогольних напоїв, забезпечуючи повну відповідність вимогам імпорту, експорту та дистрибуції.' },
+  'services.customs.desc': { en: 'Expert customs brokerage services ensuring smooth border crossings Ukraine-Europe.', ua: 'Професійні брокерські послуги для безперешкодного перетину кордону Україна-Європа.' },
+  'services.excise.title': { en: 'Excise Stamping Poland', ua: 'Акцизне маркування Польща' },
+  'services.excise.desc': { en: 'Professional excise stamp and labeling services for alcohol from Ireland and Europe in Poland. Full compliance with regulations.', ua: 'Професійні послуги акцизного маркування для алкоголю з Ірландії та Європи в Польщі. Повна відповідність вимогам.' },
+  'services.alcohol.title': { en: 'Alcohol Logistics Ireland', ua: 'Логістика алкоголю Ірландія' },
+  'services.alcohol.desc': { en: 'Specialized transport of alcoholic beverages from Ireland to Ukraine. Complete documentation and excise handling.', ua: 'Спеціалізоване перевезення алкогольних напоїв з Ірландії в Україну. Повне оформлення документів та акцизу.' },
   
   // Clients
   'clients.label': { en: 'Trusted By', ua: 'Нам довіряють' },
   'clients.title': { en: 'Our Clients', ua: 'Наші клієнти' },
   'clients.subtitle': { en: 'Partnering with leading brands across industries', ua: 'Співпрацюємо з провідними брендами різних галузей' },
   
-  // Stats
-  'stats.years': { en: 'Years of Experience', ua: 'Років досвіду' },
-  'stats.deliveries': { en: 'Successful Deliveries', ua: 'Успішних доставок' },
-  'stats.countries': { en: 'Countries Served', ua: 'Країн обслуговуємо' },
-  'stats.clients': { en: 'Happy Clients', ua: 'Задоволених клієнтів' },
-  
-  // Contact
-  'contact.title': { en: 'Request a Quote', ua: 'Запит пропозиції' },
-  'contact.subtitle': { en: 'Get in touch with our team for a customized logistics solution', ua: 'Зв\'яжіться з нашою командою для отримання індивідуального логістичного рішення' },
-  'contact.name': { en: 'Full Name', ua: 'Повне ім\'я' },
+  // Contact / Quote Form
+  'contact.title': { en: 'Request a Quote', ua: 'Запит розрахунку' },
+  'contact.subtitle': { en: 'Get a customized freight quote for Ukraine-Europe logistics', ua: 'Отримайте індивідуальний розрахунок для логістики Україна-Європа' },
+  'contact.name': { en: 'Company Name', ua: 'Назва компанії' },
   'contact.email': { en: 'Email Address', ua: 'Електронна пошта' },
   'contact.phone': { en: 'Phone Number', ua: 'Номер телефону' },
-  'contact.service': { en: 'Service Type', ua: 'Тип послуги' },
-  'contact.message': { en: 'Message', ua: 'Повідомлення' },
-  'contact.submit': { en: 'Send Request', ua: 'Надіслати запит' },
+  'contact.from': { en: 'From (Country/City)', ua: 'Звідки (Країна/Місто)' },
+  'contact.to': { en: 'To (City in Ukraine)', ua: 'Куди (Місто в Україні)' },
+  'contact.cargo': { en: 'Cargo Type', ua: 'Тип вантажу' },
+  'contact.weight': { en: 'Weight/Volume', ua: 'Вага/Об\'єм' },
+  'contact.alcohol': { en: 'Alcohol cargo?', ua: 'Алкогольний вантаж?' },
+  'contact.message': { en: 'Additional Details', ua: 'Додаткові деталі' },
+  'contact.submit': { en: 'Get Quote', ua: 'Отримати розрахунок' },
   'contact.select': { en: 'Select a service', ua: 'Оберіть послугу' },
   
   // Footer
-  'footer.tagline': { en: 'Delivering excellence across the globe.', ua: 'Доставляємо досконалість по всьому світу.' },
+  'footer.tagline': { en: 'Professional freight forwarding Ukraine ↔ Europe. B2B services.', ua: 'Професійні вантажні перевезення Україна ↔ Європа. Послуги для бізнесу.' },
   'footer.quicklinks': { en: 'Quick Links', ua: 'Швидкі посилання' },
   'footer.contact': { en: 'Contact Us', ua: 'Зв\'яжіться з нами' },
   'footer.rights': { en: 'All rights reserved.', ua: 'Всі права захищені.' },
-  'footer.address': { en: 'Kyiv, Ukraine', ua: 'Київ, Україна' },
+  'footer.address': { en: 'Poland / Ukraine', ua: 'Польща / Україна' },
+  'footer.b2b': { en: 'Business services only (B2B)', ua: 'Послуги для бізнесу (B2B)' },
+  'footer.alcohol18': { en: 'Alcohol services for 18+ only', ua: 'Послуги з алкоголем тільки для осіб 18+' },
 };
 
 interface LanguageContextType {

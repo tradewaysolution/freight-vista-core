@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Truck, Ship, Plane, Train, Warehouse, FileCheck, Stamp, ArrowRight } from 'lucide-react';
+import { Truck, Warehouse, FileCheck, Stamp, Wine, ArrowRight } from 'lucide-react';
 import exciseStampingImage from '@/assets/excise-stamping-service.jpg';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -8,10 +8,11 @@ interface ServiceCardProps {
   titleKey: string;
   descKey: string;
   image: string;
+  altText: string;
   delay: number;
 }
 
-const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, delay }) => {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altText, delay }) => {
   const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -41,11 +42,12 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
       }`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      {/* Image */}
+      {/* Image with lazy loading */}
       <div className="relative h-56 overflow-hidden">
         <img
           src={image}
-          alt={t(titleKey)}
+          alt={altText}
+          loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-navy/80 via-navy/40 to-transparent" />
@@ -65,7 +67,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
           {t(descKey)}
         </p>
         <div className="flex items-center text-primary font-medium group-hover:gap-3 transition-all">
-          <span className="text-sm">Learn more</span>
+          <span className="text-sm">{t('hero.cta.secondary')}</span>
           <ArrowRight className="h-4 w-4 ml-2 transition-transform group-hover:translate-x-1" />
         </div>
       </div>
@@ -77,7 +79,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
 };
 
 const Services: React.FC = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -98,48 +100,42 @@ const Services: React.FC = () => {
     return () => observer.disconnect();
   }, []);
 
+  // Only road freight, warehouse, customs, excise stamping, and alcohol logistics
   const services = [
     {
       icon: <Truck className="h-6 w-6" />,
       titleKey: 'services.road.title',
       descKey: 'services.road.desc',
       image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80',
+      altText: language === 'ua' ? 'FTL LTL доставка Україна Європа' : 'FTL LTL freight forwarding Ukraine Europe',
     },
     {
-      icon: <Ship className="h-6 w-6" />,
-      titleKey: 'services.sea.title',
-      descKey: 'services.sea.desc',
-      image: 'https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=800&q=80',
-    },
-    {
-      icon: <Plane className="h-6 w-6" />,
-      titleKey: 'services.air.title',
-      descKey: 'services.air.desc',
-      image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80',
-    },
-    {
-      icon: <Train className="h-6 w-6" />,
-      titleKey: 'services.rail.title',
-      descKey: 'services.rail.desc',
-      image: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80',
-    },
-    {
-      icon: <Warehouse className="h-6 w-6" />,
-      titleKey: 'services.warehouse.title',
-      descKey: 'services.warehouse.desc',
-      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
-    },
-    {
-      icon: <FileCheck className="h-6 w-6" />,
-      titleKey: 'services.customs.title',
-      descKey: 'services.customs.desc',
-      image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80',
+      icon: <Wine className="h-6 w-6" />,
+      titleKey: 'services.alcohol.title',
+      descKey: 'services.alcohol.desc',
+      image: 'https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=800&q=80',
+      altText: language === 'ua' ? 'доставка алкоголю Ірландія Україна' : 'alcohol logistics Ireland Ukraine',
     },
     {
       icon: <Stamp className="h-6 w-6" />,
       titleKey: 'services.excise.title',
       descKey: 'services.excise.desc',
       image: exciseStampingImage,
+      altText: language === 'ua' ? 'проклейка акцизних марок Польща' : 'excise stamping Poland alcohol',
+    },
+    {
+      icon: <Warehouse className="h-6 w-6" />,
+      titleKey: 'services.warehouse.title',
+      descKey: 'services.warehouse.desc',
+      image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
+      altText: language === 'ua' ? 'складські послуги Польща Україна' : 'warehousing services Poland Ukraine',
+    },
+    {
+      icon: <FileCheck className="h-6 w-6" />,
+      titleKey: 'services.customs.title',
+      descKey: 'services.customs.desc',
+      image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80',
+      altText: language === 'ua' ? 'митне оформлення Україна Європа' : 'customs clearance Ukraine Europe',
     },
   ];
 
