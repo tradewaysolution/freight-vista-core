@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Globe } from 'lucide-react';
+import { Menu, X, Globe, LogIn } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 import { Button } from './ui/button';
@@ -20,7 +20,7 @@ const Header: React.FC = () => {
   const navItems = [
     { key: 'nav.home', href: '#home' },
     { key: 'nav.services', href: '#services' },
-    { key: 'nav.about', href: '#stats' },
+    { key: 'nav.technology', href: '#technology' },
     { key: 'nav.contact', href: '#contact' },
   ];
 
@@ -38,7 +38,6 @@ const Header: React.FC = () => {
     >
       <div className="container-tight">
         <div className="flex items-center justify-between h-20">
-          {/* Logo */}
           <a href="#home" className="flex-shrink-0">
             <Logo variant={isScrolled ? 'dark' : 'light'} />
           </a>
@@ -58,8 +57,8 @@ const Header: React.FC = () => {
             ))}
           </nav>
 
-          {/* Language Switcher & CTA */}
-          <div className="hidden md:flex items-center gap-4">
+          {/* Language Switcher, Partner Login & CTA */}
+          <div className="hidden md:flex items-center gap-3">
             <button
               onClick={toggleLanguage}
               className={`flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
@@ -69,6 +68,18 @@ const Header: React.FC = () => {
               <Globe size={18} />
               <span className="uppercase">{language}</span>
             </button>
+            <Button
+              variant="outline"
+              size="sm"
+              className={`gap-2 ${
+                isScrolled 
+                  ? 'border-border text-foreground hover:bg-muted' 
+                  : 'border-white/30 text-white hover:bg-white/10'
+              }`}
+            >
+              <LogIn size={16} />
+              {t('portal.login')}
+            </Button>
             <Button
               className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow"
               size="sm"
@@ -108,9 +119,15 @@ const Header: React.FC = () => {
                   <Globe size={18} />
                   <span className="uppercase font-medium">{language}</span>
                 </button>
-                <Button className="bg-primary text-primary-foreground">
-                  {t('hero.cta')}
-                </Button>
+                <div className="flex items-center gap-2">
+                  <Button variant="outline" size="sm" className="gap-1">
+                    <LogIn size={14} />
+                    {t('portal.login')}
+                  </Button>
+                  <Button className="bg-primary text-primary-foreground" size="sm">
+                    {t('hero.cta')}
+                  </Button>
+                </div>
               </div>
             </nav>
           </div>
