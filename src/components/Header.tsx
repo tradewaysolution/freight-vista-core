@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Globe, LogIn } from 'lucide-react';
+import { Menu, X, Globe } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 import { Button } from './ui/button';
@@ -69,18 +69,6 @@ const Header: React.FC = () => {
               <span className="uppercase">{language}</span>
             </button>
             <Button
-              variant="outline"
-              size="sm"
-              className={`gap-2 ${
-                isScrolled 
-                  ? 'border-border text-foreground hover:bg-muted' 
-                  : 'border-white/30 text-white hover:bg-white/10'
-              }`}
-            >
-              <LogIn size={16} />
-              {t('portal.login')}
-            </Button>
-            <Button
               className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow"
               size="sm"
             >
@@ -119,15 +107,9 @@ const Header: React.FC = () => {
                   <Globe size={18} />
                   <span className="uppercase font-medium">{language}</span>
                 </button>
-                <div className="flex items-center gap-2">
-                  <Button variant="outline" size="sm" className="gap-1">
-                    <LogIn size={14} />
-                    {t('portal.login')}
-                  </Button>
-                  <Button className="bg-primary text-primary-foreground" size="sm">
-                    {t('hero.cta')}
-                  </Button>
-                </div>
+                <Button className="bg-primary text-primary-foreground" size="sm">
+                  {t('hero.cta')}
+                </Button>
               </div>
             </nav>
           </div>
