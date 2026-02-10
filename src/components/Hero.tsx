@@ -4,7 +4,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
 
 const Hero: React.FC = () => {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
 
   const scrollToQuote = () => {
     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
@@ -31,10 +31,7 @@ const Hero: React.FC = () => {
             type="video/mp4" 
           />
         </video>
-        {/* Dark overlay for text readability */}
         <div className="absolute inset-0 bg-black/50" />
-        
-        {/* Subtle grid pattern */}
         <div 
           className="absolute inset-0 opacity-10"
           style={{
@@ -52,11 +49,11 @@ const Hero: React.FC = () => {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 mb-8 animate-fade-up">
             <div className="w-2 h-2 rounded-full bg-primary animate-pulse" />
             <span className="text-sm text-white/90 font-medium">
-              {language === 'ua' ? 'FTL LTL Україна ↔ Європа' : 'FTL LTL Ukraine ↔ Europe'} • 24/7
+              {t('hero.badge')}
             </span>
           </div>
 
-          {/* Main Heading - SEO optimized */}
+          {/* Main Heading */}
           <h1 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
             {t('hero.title')}
           </h1>

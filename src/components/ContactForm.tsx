@@ -23,7 +23,7 @@ const ContactForm: React.FC = () => {
     to: '',
     cargo: '',
     weight: '',
-    alcohol: false,
+    excise: false,
     message: '',
   });
 
@@ -53,7 +53,6 @@ const ContactForm: React.FC = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Basic validation
     if (!formData.company.trim() || !formData.email.trim() || !formData.phone.trim()) {
       toast({
         title: language === 'ua' ? 'Помилка' : 'Error',
@@ -64,7 +63,6 @@ const ContactForm: React.FC = () => {
       return;
     }
 
-    // Email validation
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(formData.email)) {
       toast({
@@ -76,7 +74,6 @@ const ContactForm: React.FC = () => {
       return;
     }
 
-    // Simulate form submission (replace with actual API call)
     await new Promise(resolve => setTimeout(resolve, 1000));
 
     toast({
@@ -92,7 +89,7 @@ const ContactForm: React.FC = () => {
       to: '',
       cargo: '',
       weight: '',
-      alcohol: false,
+      excise: false,
       message: '',
     });
     setIsSubmitting(false);
@@ -105,7 +102,7 @@ const ContactForm: React.FC = () => {
           {/* Left Content */}
           <div className={`transition-all duration-700 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
             <span className="inline-block text-primary font-semibold text-sm uppercase tracking-wider mb-4">
-              {language === 'ua' ? 'Розрахунок вартості' : 'Cost Calculation'}
+              {language === 'ua' ? 'Розрахунок логістики' : 'Logistics Quote'}
             </span>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
               {t('contact.title')}
@@ -114,13 +111,12 @@ const ContactForm: React.FC = () => {
               {t('contact.subtitle')}
             </p>
 
-            {/* Features */}
             <div className="space-y-4">
               {[
-                language === 'ua' ? 'FTL/LTL перевезення Україна ↔ Європа' : 'FTL/LTL freight Ukraine ↔ Europe',
-                language === 'ua' ? 'Акцизне маркування алкоголю в Польщі' : 'Excise stamping for alcohol in Poland',
-                language === 'ua' ? 'Логістика алкоголю з Ірландії' : 'Alcohol logistics from Ireland',
-                language === 'ua' ? 'Митне оформлення та складування' : 'Customs clearance and warehousing',
+                language === 'ua' ? 'Акцизне маркування з DataMatrix 2026' : 'Excise marking with 2026 DataMatrix codes',
+                language === 'ua' ? 'Митне складування в Ірландії та Польщі' : 'Bonded warehousing in Ireland and Poland',
+                language === 'ua' ? 'Виділені маршрути Ірландія — Польща — Україна' : 'Dedicated routes Ireland — Poland — Ukraine',
+                language === 'ua' ? 'Повна документальна підтримка' : 'Full documentation support',
               ].map((feature, index) => (
                 <div key={index} className="flex items-center gap-3">
                   <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
@@ -134,7 +130,6 @@ const ContactForm: React.FC = () => {
           <div className={`transition-all duration-700 delay-200 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
             <form onSubmit={handleSubmit} className="bg-card rounded-2xl p-8 shadow-lg border border-border">
               <div className="grid gap-6">
-                {/* Company & Email */}
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <Label htmlFor="company" className="text-foreground mb-2 block">
@@ -167,7 +162,6 @@ const ContactForm: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Phone */}
                 <div>
                   <Label htmlFor="phone" className="text-foreground mb-2 block">
                     {t('contact.phone')} *
@@ -178,13 +172,12 @@ const ContactForm: React.FC = () => {
                     type="tel"
                     value={formData.phone}
                     onChange={handleInputChange}
-                    placeholder="+380..."
+                    placeholder="+353... / +380..."
                     className="bg-background"
                     required
                   />
                 </div>
 
-                {/* From & To */}
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <Label htmlFor="from" className="text-foreground mb-2 block">
@@ -208,13 +201,12 @@ const ContactForm: React.FC = () => {
                       name="to"
                       value={formData.to}
                       onChange={handleInputChange}
-                      placeholder={language === 'ua' ? 'Київ' : 'Kyiv'}
+                      placeholder={language === 'ua' ? 'Україна, Київ' : 'Ukraine, Kyiv'}
                       className="bg-background"
                     />
                   </div>
                 </div>
 
-                {/* Cargo & Weight */}
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <Label htmlFor="cargo" className="text-foreground mb-2 block">
@@ -225,7 +217,7 @@ const ContactForm: React.FC = () => {
                       name="cargo"
                       value={formData.cargo}
                       onChange={handleInputChange}
-                      placeholder={language === 'ua' ? 'Алкоголь, віскі' : 'Alcohol, whiskey'}
+                      placeholder={language === 'ua' ? 'Віскі, лікери...' : 'Whiskey, liqueurs...'}
                       className="bg-background"
                     />
                   </div>
@@ -238,25 +230,23 @@ const ContactForm: React.FC = () => {
                       name="weight"
                       value={formData.weight}
                       onChange={handleInputChange}
-                      placeholder={language === 'ua' ? '10 т / 33 піддони' : '10 t / 33 pallets'}
+                      placeholder={language === 'ua' ? '33 палети / 500 ящиків' : '33 pallets / 500 cases'}
                       className="bg-background"
                     />
                   </div>
                 </div>
 
-                {/* Alcohol checkbox */}
                 <div className="flex items-center gap-3">
                   <Checkbox
-                    id="alcohol"
-                    checked={formData.alcohol}
-                    onCheckedChange={(checked) => setFormData(prev => ({ ...prev, alcohol: checked === true }))}
+                    id="excise"
+                    checked={formData.excise}
+                    onCheckedChange={(checked) => setFormData(prev => ({ ...prev, excise: checked === true }))}
                   />
-                  <Label htmlFor="alcohol" className="text-foreground cursor-pointer">
-                    {t('contact.alcohol')}
+                  <Label htmlFor="excise" className="text-foreground cursor-pointer">
+                    {t('contact.excise')}
                   </Label>
                 </div>
 
-                {/* Message */}
                 <div>
                   <Label htmlFor="message" className="text-foreground mb-2 block">
                     {t('contact.message')}
@@ -266,12 +256,11 @@ const ContactForm: React.FC = () => {
                     name="message"
                     value={formData.message}
                     onChange={handleInputChange}
-                    placeholder={language === 'ua' ? 'Додаткова інформація про вантаж...' : 'Additional cargo information...'}
+                    placeholder={language === 'ua' ? 'Додаткова інформація...' : 'Additional information...'}
                     className="bg-background min-h-[100px]"
                   />
                 </div>
 
-                {/* Submit */}
                 <Button
                   type="submit"
                   size="lg"

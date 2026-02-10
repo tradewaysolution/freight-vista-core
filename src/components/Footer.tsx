@@ -16,13 +16,14 @@ const Footer: React.FC = () => {
   const quickLinks = [
     { key: 'nav.home', href: '#home' },
     { key: 'nav.services', href: '#services' },
+    { key: 'nav.technology', href: '#technology' },
     { key: 'nav.contact', href: '#contact' },
   ];
 
   const services = [
-    { key: 'services.road.title', href: '#services' },
     { key: 'services.excise.title', href: '#services' },
-    { key: 'services.customs.title', href: '#services' },
+    { key: 'services.warehouse.title', href: '#services' },
+    { key: 'services.freight.title', href: '#services' },
   ];
 
   const socialLinks = [
