@@ -85,7 +85,7 @@ export const translations: Translations = {
   'contact.submit': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   
   // Footer
-  'footer.tagline': { en: 'B2B alcohol logistics & excise labeling services. Ireland ↔ Poland ↔ Ukraine.', ua: 'B2B логістика алкоголю та акцизне маркування. Ірландія ↔ Польща ↔ Україна.' },
+  'footer.tagline': { en: 'B2B alcohol logistics & excise labeling services. Europe ↔ Poland ↔ Ukraine.', ua: 'B2B логістика алкоголю та акцизне маркування. Європа ↔ Польща ↔ Україна.' },
   'footer.quicklinks': { en: 'Quick Links', ua: 'Швидкі посилання' },
   'footer.contact': { en: 'Contact Us', ua: 'Зв\'яжіться з нами' },
   'footer.rights': { en: 'All rights reserved.', ua: 'Всі права захищені.' },
