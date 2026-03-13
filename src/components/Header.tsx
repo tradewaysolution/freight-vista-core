@@ -57,7 +57,7 @@ const Header: React.FC = () => {
             ))}
           </nav>
 
-          {/* Language Switcher, Partner Login & CTA */}
+          {/* Language Switcher, Contact & CTA */}
           <div className="hidden md:flex items-center gap-3">
             <button
               onClick={toggleLanguage}
@@ -68,11 +68,43 @@ const Header: React.FC = () => {
               <Globe size={18} />
               <span className="uppercase">{language}</span>
             </button>
+            <a
+              href="https://wa.me/380951473131"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
+                isScrolled ? 'text-foreground' : 'text-white'
+              }`}
+              title="WhatsApp"
+            >
+              <MessageCircle size={18} />
+            </a>
+            <a
+              href="https://t.me/+380951473131"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
+                isScrolled ? 'text-foreground' : 'text-white'
+              }`}
+              title="Telegram"
+            >
+              <Send size={18} />
+            </a>
+            <a
+              href="tel:+380951473131"
+              className={`flex items-center gap-1.5 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
+                isScrolled ? 'text-foreground' : 'text-white'
+              }`}
+            >
+              <Phone size={16} />
+              <span>+380 95 147 3131</span>
+            </a>
             <Button
               className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow"
               size="sm"
+              asChild
             >
-              {t('hero.cta')}
+              <a href="#contact">{t('hero.cta')}</a>
             </Button>
           </div>
 
