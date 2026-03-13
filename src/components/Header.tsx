@@ -131,7 +131,19 @@ const Header: React.FC = () => {
                   {t(item.key)}
                 </a>
               ))}
-              <div className="flex items-center justify-between pt-4 border-t border-border mt-2">
+              <div className="flex items-center gap-3 pt-4 border-t border-border mt-2">
+                <a href="tel:+380951473131" className="flex items-center gap-1.5 text-foreground text-sm">
+                  <Phone size={16} />
+                  +380 95 147 3131
+                </a>
+                <a href="https://wa.me/380951473131" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
+                  <MessageCircle size={18} />
+                </a>
+                <a href="https://t.me/+380951473131" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
+                  <Send size={18} />
+                </a>
+              </div>
+              <div className="flex items-center justify-between pt-3">
                 <button
                   onClick={toggleLanguage}
                   className="flex items-center gap-2 text-foreground px-4 py-2"
@@ -139,8 +151,8 @@ const Header: React.FC = () => {
                   <Globe size={18} />
                   <span className="uppercase font-medium">{language}</span>
                 </button>
-                <Button className="bg-primary text-primary-foreground" size="sm">
-                  {t('hero.cta')}
+                <Button className="bg-primary text-primary-foreground" size="sm" asChild>
+                  <a href="#contact">{t('hero.cta')}</a>
                 </Button>
               </div>
             </nav>
