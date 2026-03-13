@@ -32,7 +32,7 @@ export const translations: Translations = {
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
-  'services.subtitle': { en: 'End-to-end logistics for excise goods between Ireland, Poland, and Ukraine', ua: 'Комплексна логістика підакцизних товарів між Ірландією, Польщею та Україною' },
+  'services.subtitle': { en: 'End-to-end logistics for excise goods between Europe, Poland, and Ukraine', ua: 'Комплексна логістика підакцизних товарів між Європою, Польщею та Україною' },
   
   'services.excise.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне маркування та етикетування' },
   'services.excise.desc': { en: 'High-precision application of customer-provided excise stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне нанесення наданих клієнтом акцизних марок, включаючи нові цифрові коди DataMatrix 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
