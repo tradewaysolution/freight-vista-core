@@ -28,7 +28,7 @@ export const translations: Translations = {
   },
   'hero.cta': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
-  'hero.badge': { en: 'B2B Alcohol Supply Chain — Ireland ↔ Poland ↔ Ukraine', ua: 'B2B Ланцюг постачання алкоголю — Ірландія ↔ Польща ↔ Україна' },
+  'hero.badge': { en: 'B2B Alcohol Supply Chain — Europe ↔ Poland ↔ Ukraine', ua: 'B2B Ланцюг постачання алкоголю — Європа ↔ Польща ↔ Україна' },
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
