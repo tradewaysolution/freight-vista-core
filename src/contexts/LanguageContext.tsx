@@ -38,7 +38,7 @@ export const translations: Translations = {
   'services.excise.desc': { en: 'High-precision application of customer-provided excise stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне нанесення наданих клієнтом акцизних марок, включаючи нові цифрові коди DataMatrix 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
   
   'services.warehouse.title': { en: 'Bonded Warehousing', ua: 'Митне складування' },
-  'services.warehouse.desc': { en: 'Strategic consolidation hubs in Ireland and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Ірландії та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
+  'services.warehouse.desc': { en: 'Strategic consolidation hubs in Europe and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Європі та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
   
   'services.freight.title': { en: 'Cross-Border Freight', ua: 'Міжнародні перевезення' },
   'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Ireland, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Ірландією, Польщею та Україною. Повна підтримка документації.' },
