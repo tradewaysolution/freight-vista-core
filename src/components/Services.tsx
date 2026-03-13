@@ -108,14 +108,14 @@ const Services: React.FC = () => {
       titleKey: 'services.warehouse.title',
       descKey: 'services.warehouse.desc',
       image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'митне складування Ірландія Польща' : 'bonded warehousing Ireland Poland',
+      altText: language === 'ua' ? 'митне складування Європа Польща' : 'bonded warehousing Europe Poland',
     },
     {
       icon: <Truck className="h-6 w-6" />,
       titleKey: 'services.freight.title',
       descKey: 'services.freight.desc',
       image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Ireland Ukraine',
+      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Europe Ukraine',
     },
   ];
 

@@ -19,8 +19,8 @@ export const translations: Translations = {
   
   // Hero
   'hero.title': { 
-    en: 'B2B Alcohol Logistics & Excise Labeling: Ireland ↔ Ukraine', 
-    ua: 'B2B Логістика алкоголю та акцизне маркування: Ірландія ↔ Україна' 
+    en: 'B2B Alcohol Logistics & Excise Labeling: Europe ↔ Ukraine', 
+    ua: 'B2B Логістика алкоголю та акцизне маркування: Європа ↔ Україна' 
   },
   'hero.subtitle': { 
     en: 'Comprehensive supply chain solutions for importers. Professional application of customer-provided excise stamps, labeling, and secure bonded warehousing.', 
@@ -28,20 +28,20 @@ export const translations: Translations = {
   },
   'hero.cta': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
-  'hero.badge': { en: 'B2B Alcohol Supply Chain — Ireland ↔ Poland ↔ Ukraine', ua: 'B2B Ланцюг постачання алкоголю — Ірландія ↔ Польща ↔ Україна' },
+  'hero.badge': { en: 'B2B Alcohol Supply Chain — Europe ↔ Poland ↔ Ukraine', ua: 'B2B Ланцюг постачання алкоголю — Європа ↔ Польща ↔ Україна' },
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
-  'services.subtitle': { en: 'End-to-end logistics for excise goods between Ireland, Poland, and Ukraine', ua: 'Комплексна логістика підакцизних товарів між Ірландією, Польщею та Україною' },
+  'services.subtitle': { en: 'End-to-end logistics for excise goods between Europe, Poland, and Ukraine', ua: 'Комплексна логістика підакцизних товарів між Європою, Польщею та Україною' },
   
   'services.excise.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне маркування та етикетування' },
   'services.excise.desc': { en: 'High-precision application of customer-provided excise stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне нанесення наданих клієнтом акцизних марок, включаючи нові цифрові коди DataMatrix 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
   
   'services.warehouse.title': { en: 'Bonded Warehousing', ua: 'Митне складування' },
-  'services.warehouse.desc': { en: 'Strategic consolidation hubs in Ireland and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Ірландії та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
+  'services.warehouse.desc': { en: 'Strategic consolidation hubs in Europe and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Європі та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
   
   'services.freight.title': { en: 'Cross-Border Freight', ua: 'Міжнародні перевезення' },
-  'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Ireland, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Ірландією, Польщею та Україною. Повна підтримка документації.' },
+  'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Europe, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Європою, Польщею та Україною. Повна підтримка документації.' },
   
   // Technology
   'tech.title': { en: 'Quality & Technology', ua: 'Якість і технології' },
@@ -85,11 +85,11 @@ export const translations: Translations = {
   'contact.submit': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   
   // Footer
-  'footer.tagline': { en: 'B2B alcohol logistics & excise labeling services. Ireland ↔ Poland ↔ Ukraine.', ua: 'B2B логістика алкоголю та акцизне маркування. Ірландія ↔ Польща ↔ Україна.' },
+  'footer.tagline': { en: 'B2B alcohol logistics & excise labeling services. Europe ↔ Poland ↔ Ukraine.', ua: 'B2B логістика алкоголю та акцизне маркування. Європа ↔ Польща ↔ Україна.' },
   'footer.quicklinks': { en: 'Quick Links', ua: 'Швидкі посилання' },
   'footer.contact': { en: 'Contact Us', ua: 'Зв\'яжіться з нами' },
   'footer.rights': { en: 'All rights reserved.', ua: 'Всі права захищені.' },
-  'footer.address': { en: 'Ireland / Poland / Ukraine', ua: 'Ірландія / Польща / Україна' },
+  'footer.address': { en: 'Europe / Poland / Ukraine', ua: 'Європа / Польща / Україна' },
   'footer.b2b': { en: 'Business services only (B2B)', ua: 'Послуги для бізнесу (B2B)' },
   'footer.alcohol18': { en: 'Alcohol services for 18+ only', ua: 'Послуги з алкоголем тільки для осіб 18+' },
 };
