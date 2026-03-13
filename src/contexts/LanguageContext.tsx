@@ -41,7 +41,7 @@ export const translations: Translations = {
   'services.warehouse.desc': { en: 'Strategic consolidation hubs in Europe and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Європі та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
   
   'services.freight.title': { en: 'Cross-Border Freight', ua: 'Міжнародні перевезення' },
-  'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Ireland, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Ірландією, Польщею та Україною. Повна підтримка документації.' },
+  'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Europe, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Європою, Польщею та Україною. Повна підтримка документації.' },
   
   // Technology
   'tech.title': { en: 'Quality & Technology', ua: 'Якість і технології' },
