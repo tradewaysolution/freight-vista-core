@@ -19,8 +19,8 @@ export const translations: Translations = {
   
   // Hero
   'hero.title': { 
-    en: 'B2B Alcohol Logistics & Excise Labeling: Ireland ↔ Ukraine', 
-    ua: 'B2B Логістика алкоголю та акцизне маркування: Ірландія ↔ Україна' 
+    en: 'B2B Alcohol Logistics & Excise Labeling: Europe ↔ Ukraine', 
+    ua: 'B2B Логістика алкоголю та акцизне маркування: Європа ↔ Україна' 
   },
   'hero.subtitle': { 
     en: 'Comprehensive supply chain solutions for importers. Professional application of customer-provided excise stamps, labeling, and secure bonded warehousing.', 
