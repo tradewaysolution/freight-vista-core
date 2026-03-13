@@ -3,7 +3,7 @@ import { Facebook, Linkedin, Instagram, ArrowUp, Phone, Mail, MessageCircle, Sen
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
-const PHONE_NUMBER = '380441234567'; // Replace with actual phone number
+const PHONE_NUMBER = '380951473131';
 const EMAIL = 'info@tradewaysolution.com';
 
 const Footer: React.FC = () => {
