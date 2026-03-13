@@ -111,7 +111,7 @@ const LogisticsMap: React.FC = () => {
               </circle>
             )}
             <text x="150" y="270" textAnchor="middle" fill="white" fontSize="15" fontWeight="700">Dublin</text>
-            <text x="150" y="288" textAnchor="middle" fill="hsl(var(--primary))" fontSize="11" fontWeight="500">Ireland 🇮🇪</text>
+            <text x="150" y="288" textAnchor="middle" fill="hsl(var(--primary))" fontSize="11" fontWeight="500">Europe 🇪🇺</text>
             <text x="150" y="304" textAnchor="middle" fill="white" opacity="0.5" fontSize="10">Origin Hub</text>
 
             {/* ── Warsaw Hub ── */}

@@ -115,7 +115,7 @@ const Services: React.FC = () => {
       titleKey: 'services.freight.title',
       descKey: 'services.freight.desc',
       image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Ireland Ukraine',
+      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Europe Ukraine',
     },
   ];
 

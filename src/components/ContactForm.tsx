@@ -186,7 +186,7 @@ const ContactForm: React.FC = () => {
                       name="from"
                       value={formData.from}
                       onChange={handleInputChange}
-                      placeholder={language === 'ua' ? 'Ірландія, Дублін' : 'Ireland, Dublin'}
+                      placeholder={language === 'ua' ? 'Європа, Дублін' : 'Europe, Dublin'}
                       className="bg-background"
                     />
                   </div>

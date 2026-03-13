@@ -89,7 +89,7 @@ export const translations: Translations = {
   'footer.quicklinks': { en: 'Quick Links', ua: 'Швидкі посилання' },
   'footer.contact': { en: 'Contact Us', ua: 'Зв\'яжіться з нами' },
   'footer.rights': { en: 'All rights reserved.', ua: 'Всі права захищені.' },
-  'footer.address': { en: 'Ireland / Poland / Ukraine', ua: 'Ірландія / Польща / Україна' },
+  'footer.address': { en: 'Europe / Poland / Ukraine', ua: 'Європа / Польща / Україна' },
   'footer.b2b': { en: 'Business services only (B2B)', ua: 'Послуги для бізнесу (B2B)' },
   'footer.alcohol18': { en: 'Alcohol services for 18+ only', ua: 'Послуги з алкоголем тільки для осіб 18+' },
 };
