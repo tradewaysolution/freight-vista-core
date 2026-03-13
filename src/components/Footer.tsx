@@ -3,7 +3,7 @@ import { Facebook, Linkedin, Instagram, ArrowUp, Phone, Mail, MessageCircle, Sen
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
-const PHONE_NUMBER = '380441234567'; // Replace with actual phone number
+const PHONE_NUMBER = '380951473131';
 const EMAIL = 'info@tradewaysolution.com';
 
 const Footer: React.FC = () => {
@@ -120,7 +120,7 @@ const Footer: React.FC = () => {
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary" />
                 <a href={`tel:+${PHONE_NUMBER}`} className="hover:text-primary transition-colors">
-                  +{PHONE_NUMBER.slice(0,3)} {PHONE_NUMBER.slice(3,5)} {PHONE_NUMBER.slice(5,8)} {PHONE_NUMBER.slice(8)}
+                  +380 95 147 3131
                 </a>
               </li>
               <li className="flex items-center gap-2">

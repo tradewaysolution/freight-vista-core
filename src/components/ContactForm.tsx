@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { CheckCircle, ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { useNavigate } from 'react-router-dom';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
@@ -11,6 +12,7 @@ import { useToast } from '@/hooks/use-toast';
 const ContactForm: React.FC = () => {
   const { t, language } = useLanguage();
   const { toast } = useToast();
+  const navigate = useNavigate();
   const [isVisible, setIsVisible] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
@@ -76,11 +78,6 @@ const ContactForm: React.FC = () => {
 
     await new Promise(resolve => setTimeout(resolve, 1000));
 
-    toast({
-      title: language === 'ua' ? 'Запит надіслано!' : 'Request sent!',
-      description: language === 'ua' ? 'Ми зв\'яжемося з вами найближчим часом' : 'We will contact you soon',
-    });
-
     setFormData({
       company: '',
       email: '',
@@ -93,6 +90,7 @@ const ContactForm: React.FC = () => {
       message: '',
     });
     setIsSubmitting(false);
+    navigate('/thank-you');
   };
 
   return (
