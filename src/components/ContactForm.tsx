@@ -112,8 +112,8 @@ const ContactForm: React.FC = () => {
             <div className="space-y-4">
               {[
                 language === 'ua' ? 'Акцизне маркування з DataMatrix 2026' : 'Excise marking with 2026 DataMatrix codes',
-                language === 'ua' ? 'Митне складування в Ірландії та Польщі' : 'Bonded warehousing in Ireland and Poland',
-                language === 'ua' ? 'Виділені маршрути Ірландія — Польща — Україна' : 'Dedicated routes Ireland — Poland — Ukraine',
+                language === 'ua' ? 'Митне складування в Європі та Польщі' : 'Bonded warehousing in Europe and Poland',
+                language === 'ua' ? 'Виділені маршрути Європа — Польща — Україна' : 'Dedicated routes Europe — Poland — Ukraine',
                 language === 'ua' ? 'Повна документальна підтримка' : 'Full documentation support',
               ].map((feature, index) => (
                 <div key={index} className="flex items-center gap-3">
