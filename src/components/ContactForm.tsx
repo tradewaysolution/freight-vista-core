@@ -78,11 +78,6 @@ const ContactForm: React.FC = () => {
 
     await new Promise(resolve => setTimeout(resolve, 1000));
 
-    toast({
-      title: language === 'ua' ? 'Запит надіслано!' : 'Request sent!',
-      description: language === 'ua' ? 'Ми зв\'яжемося з вами найближчим часом' : 'We will contact you soon',
-    });
-
     setFormData({
       company: '',
       email: '',
@@ -95,6 +90,7 @@ const ContactForm: React.FC = () => {
       message: '',
     });
     setIsSubmitting(false);
+    navigate('/thank-you');
   };
 
   return (
