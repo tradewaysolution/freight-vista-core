@@ -12,6 +12,7 @@ import { useToast } from '@/hooks/use-toast';
 const ContactForm: React.FC = () => {
   const { t, language } = useLanguage();
   const { toast } = useToast();
+  const navigate = useNavigate();
   const [isVisible, setIsVisible] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
