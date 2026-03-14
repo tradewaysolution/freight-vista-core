@@ -4,7 +4,19 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
 
 const Hero: React.FC = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+
+  // Dynamic document title & meta description based on language
+  React.useEffect(() => {
+    document.title = t('meta.title');
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', t('meta.description'));
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', t('meta.title'));
+    const ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute('content', t('meta.description'));
+    document.documentElement.lang = language === 'ua' ? 'uk' : 'en';
+  }, [language, t]);
 
   const scrollToQuote = () => {
     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
