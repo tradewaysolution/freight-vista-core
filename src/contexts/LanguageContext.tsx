@@ -92,6 +92,17 @@ export const translations: Translations = {
   'footer.address': { en: 'Europe / Poland / Ukraine', ua: 'Європа / Польща / Україна' },
   'footer.b2b': { en: 'Business services only (B2B)', ua: 'Послуги для бізнесу (B2B)' },
   'footer.alcohol18': { en: 'Alcohol services for 18+ only', ua: 'Послуги з алкоголем тільки для осіб 18+' },
+
+  // SEO / Meta
+  'meta.title': { en: 'TradeWay Solution — B2B Alcohol Logistics & Excise Labeling | Europe ↔ Ukraine', ua: 'TradeWay Solution — B2B Логістика Алкоголю та Акцизне Маркування | Європа ↔ Україна' },
+  'meta.description': { en: 'B2B logistics for alcohol importers. Excise marking, bonded warehousing and cross-border freight between Europe and Ukraine. Get a free quote today.', ua: 'B2B логістика для імпортерів алкоголю. Акцизне маркування, митний склад та міжнародні перевезення між Європою та Україною. Отримайте безкоштовний розрахунок.' },
+
+  // Image alt texts
+  'alt.hero.video': { en: 'Logistics trucks on a European highway', ua: 'Логістичні вантажівки на європейській автомагістралі' },
+  'alt.excise': { en: 'Excise stamp application with DataMatrix code on alcohol bottles', ua: 'Нанесення акцизної марки з кодом DataMatrix на пляшки з алкоголем' },
+  'alt.warehouse': { en: 'Bonded warehouse with palletized cargo in Europe', ua: 'Митний склад з палетизованим вантажем у Європі' },
+  'alt.freight': { en: 'Cross-border freight truck transporting excise goods', ua: 'Вантажівка міжнародного перевезення підакцизних товарів' },
+  'alt.map': { en: 'Logistics corridor map: Dublin to Warsaw to Kyiv', ua: 'Карта логістичного коридору: Дублін — Варшава — Київ' },
 };
 
 interface LanguageContextType {

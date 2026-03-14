@@ -37,6 +37,7 @@ const Hero: React.FC = () => {
           playsInline
           className="w-full h-full object-cover"
           poster="https://images.pexels.com/videos/17899033/pexels-photo-17899033.jpeg"
+          aria-label={t('alt.hero.video')}
         >
           <source 
             src="https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4" 

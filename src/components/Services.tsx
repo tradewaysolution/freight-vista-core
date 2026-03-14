@@ -74,7 +74,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
 };
 
 const Services: React.FC = () => {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
