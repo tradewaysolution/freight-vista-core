@@ -45,7 +45,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
       <div className="relative h-56 overflow-hidden">
         <img
           src={image}
-          alt={altText}
+          alt={t(altKey)}
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
