@@ -12,7 +12,7 @@ interface ServiceCardProps {
   delay: number;
 }
 
-const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altText, delay }) => {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay }) => {
   const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
