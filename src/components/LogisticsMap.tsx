@@ -3,6 +3,7 @@ import { MapPin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const LogisticsMap: React.FC = () => {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
@@ -48,7 +49,7 @@ const LogisticsMap: React.FC = () => {
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
             className="w-full max-w-4xl mx-auto"
-            aria-label="Logistics corridor map: Dublin to Warsaw to Kyiv"
+            aria-label={t('alt.map')}
           >
             {/* Simplified Europe outline */}
             <path

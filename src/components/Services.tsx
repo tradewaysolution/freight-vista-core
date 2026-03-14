@@ -8,11 +8,11 @@ interface ServiceCardProps {
   titleKey: string;
   descKey: string;
   image: string;
-  altText: string;
+  altKey: string;
   delay: number;
 }
 
-const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altText, delay }) => {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay }) => {
   const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -45,7 +45,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
       <div className="relative h-56 overflow-hidden">
         <img
           src={image}
-          alt={altText}
+          alt={t(altKey)}
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
@@ -74,7 +74,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
 };
 
 const Services: React.FC = () => {
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -101,21 +101,21 @@ const Services: React.FC = () => {
       titleKey: 'services.excise.title',
       descKey: 'services.excise.desc',
       image: exciseStampingImage,
-      altText: language === 'ua' ? 'акцизне маркування DataMatrix 2026 Польща' : 'excise stamping DataMatrix 2026 Poland',
+      altKey: 'alt.excise',
     },
     {
       icon: <Warehouse className="h-6 w-6" />,
       titleKey: 'services.warehouse.title',
       descKey: 'services.warehouse.desc',
       image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'митне складування Європа Польща' : 'bonded warehousing Europe Poland',
+      altKey: 'alt.warehouse',
     },
     {
       icon: <Truck className="h-6 w-6" />,
       titleKey: 'services.freight.title',
       descKey: 'services.freight.desc',
       image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Europe Ukraine',
+      altKey: 'alt.freight',
     },
   ];
 
