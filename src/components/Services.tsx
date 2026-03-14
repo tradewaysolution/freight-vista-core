@@ -8,7 +8,7 @@ interface ServiceCardProps {
   titleKey: string;
   descKey: string;
   image: string;
-  altText: string;
+  altKey: string;
   delay: number;
 }
 
