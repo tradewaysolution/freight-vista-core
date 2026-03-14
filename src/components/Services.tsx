@@ -101,21 +101,21 @@ const Services: React.FC = () => {
       titleKey: 'services.excise.title',
       descKey: 'services.excise.desc',
       image: exciseStampingImage,
-      altText: language === 'ua' ? 'акцизне маркування DataMatrix 2026 Польща' : 'excise stamping DataMatrix 2026 Poland',
+      altKey: 'alt.excise',
     },
     {
       icon: <Warehouse className="h-6 w-6" />,
       titleKey: 'services.warehouse.title',
       descKey: 'services.warehouse.desc',
       image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'митне складування Європа Польща' : 'bonded warehousing Europe Poland',
+      altKey: 'alt.warehouse',
     },
     {
       icon: <Truck className="h-6 w-6" />,
       titleKey: 'services.freight.title',
       descKey: 'services.freight.desc',
       image: 'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80',
-      altText: language === 'ua' ? 'міжнародні перевезення акцизних товарів' : 'cross-border freight excise goods Europe Ukraine',
+      altKey: 'alt.freight',
     },
   ];
 
