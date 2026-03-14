@@ -19,16 +19,16 @@ export const translations: Translations = {
   
   // Hero
   'hero.title': { 
-    en: 'B2B Alcohol Logistics & Excise Labeling: Europe ↔ Ukraine', 
-    ua: 'B2B Логістика алкоголю та акцизне маркування: Європа ↔ Україна' 
+    en: 'Alcohol Logistics Europe → Ukraine', 
+    ua: 'Алкогольна логістика Європа → Україна' 
   },
   'hero.subtitle': { 
-    en: 'Comprehensive supply chain solutions for importers. Professional application of customer-provided excise stamps, labeling, and secure bonded warehousing.', 
-    ua: 'Комплексні рішення ланцюга постачання для імпортерів. Професійне нанесення наданих клієнтом акцизних марок, маркування та безпечне митне складування.' 
+    en: 'Export documents, transport, excise marking, customs clearance and delivery — all in one place.', 
+    ua: 'Експортні документи, транспорт, акцизне маркування, митне оформлення та доставка — все в одному місці.' 
   },
   'hero.cta': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
-  'hero.badge': { en: 'B2B Alcohol Supply Chain — Europe ↔ Poland ↔ Ukraine', ua: 'B2B Ланцюг постачання алкоголю — Європа ↔ Польща ↔ Україна' },
+  'hero.badge': { en: 'Full Service Freight Forwarding', ua: 'Фрейт Форвардинг під ключ' },
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
