@@ -3,6 +3,7 @@ import { MapPin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const LogisticsMap: React.FC = () => {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
