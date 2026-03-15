@@ -106,10 +106,6 @@ const ExciseServiceContent: React.FC = () => {
   );
 };
 
-const ExciseService: React.FC = () => (
-  <LanguageProvider>
-    <ExciseServiceContent />
-  </LanguageProvider>
-);
+const ExciseService: React.FC = () => <ExciseServiceContent />;
 
 export default ExciseService;

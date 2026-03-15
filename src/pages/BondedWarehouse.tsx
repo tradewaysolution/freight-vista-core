@@ -74,10 +74,6 @@ const BondedWarehouseContent: React.FC = () => {
   );
 };
 
-const BondedWarehouse: React.FC = () => (
-  <LanguageProvider>
-    <BondedWarehouseContent />
-  </LanguageProvider>
-);
+const BondedWarehouse: React.FC = () => <BondedWarehouseContent />;
 
 export default BondedWarehouse;
