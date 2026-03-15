@@ -79,10 +79,6 @@ const ThankYouContent: React.FC = () => {
   );
 };
 
-const ThankYou: React.FC = () => (
-  <LanguageProvider>
-    <ThankYouContent />
-  </LanguageProvider>
-);
+const ThankYou: React.FC = () => <ThankYouContent />;
 
 export default ThankYou;
