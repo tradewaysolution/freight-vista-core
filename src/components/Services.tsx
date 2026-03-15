@@ -14,8 +14,9 @@ interface ServiceCardProps {
   link?: string;
 }
 
-const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay }) => {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay, link }) => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
