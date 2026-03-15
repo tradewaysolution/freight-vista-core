@@ -48,7 +48,7 @@ const Header: React.FC = () => {
               <a
                 key={item.key}
                 href={item.href}
-                className={`text-sm font-medium transition-colors duration-200 hover:text-primary ${
+                className={`text-sm font-bold transition-colors duration-200 hover:text-primary ${
                   isScrolled ? 'text-foreground' : 'text-white'
                 }`}
               >
