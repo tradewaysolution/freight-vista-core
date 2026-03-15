@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/contexts/LanguageContext';
 import { Stamp, CheckCircle, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import exciseImage from '@/assets/excise-stamping-service.jpg';
@@ -106,10 +106,6 @@ const ExciseServiceContent: React.FC = () => {
   );
 };
 
-const ExciseService: React.FC = () => (
-  <LanguageProvider>
-    <ExciseServiceContent />
-  </LanguageProvider>
-);
+const ExciseService: React.FC = () => <ExciseServiceContent />;
 
 export default ExciseService;

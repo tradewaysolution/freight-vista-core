@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { LanguageProvider, useLanguage } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/contexts/LanguageContext';
 import { Warehouse, CheckCircle, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Header from '@/components/Header';
@@ -74,10 +74,6 @@ const BondedWarehouseContent: React.FC = () => {
   );
 };
 
-const BondedWarehouse: React.FC = () => (
-  <LanguageProvider>
-    <BondedWarehouseContent />
-  </LanguageProvider>
-);
+const BondedWarehouse: React.FC = () => <BondedWarehouseContent />;
 
 export default BondedWarehouse;
