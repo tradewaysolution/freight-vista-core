@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Globe, Phone, MessageCircle, Send } from 'lucide-react';
+import { Menu, X, Phone, MessageCircle, Send } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 import { Button } from './ui/button';
@@ -24,9 +24,6 @@ const Header: React.FC = () => {
     { key: 'nav.contact', href: '#contact' },
   ];
 
-  const toggleLanguage = () => {
-    setLanguage(language === 'en' ? 'ua' : 'en');
-  };
 
   return (
     <header
@@ -59,15 +56,29 @@ const Header: React.FC = () => {
 
           {/* Language Switcher, Contact & CTA */}
           <div className="hidden md:flex items-center gap-3">
-            <button
-              onClick={toggleLanguage}
-              className={`flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
-                isScrolled ? 'text-foreground' : 'text-white'
-              }`}
-            >
-              <Globe size={18} />
-              <span className="uppercase">{language}</span>
-            </button>
+            <div className="flex items-center gap-1">
+              <button
+                onClick={() => setLanguage('ua')}
+                className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
+                  language === 'ua'
+                    ? 'bg-primary text-primary-foreground'
+                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                }`}
+              >
+                UA
+              </button>
+              <span className={`text-sm ${isScrolled ? 'text-foreground/40' : 'text-white/40'}`}>|</span>
+              <button
+                onClick={() => setLanguage('en')}
+                className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
+                  language === 'en'
+                    ? 'bg-primary text-primary-foreground'
+                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                }`}
+              >
+                EN
+              </button>
+            </div>
             <a
               href="https://wa.me/380951473131"
               target="_blank"
@@ -144,13 +155,25 @@ const Header: React.FC = () => {
                 </a>
               </div>
               <div className="flex items-center justify-between pt-3">
-                <button
-                  onClick={toggleLanguage}
-                  className="flex items-center gap-2 text-foreground px-4 py-2"
-                >
-                  <Globe size={18} />
-                  <span className="uppercase font-medium">{language}</span>
-                </button>
+                <div className="flex items-center gap-1 px-4 py-2">
+                  <button
+                    onClick={() => setLanguage('ua')}
+                    className={`px-3 py-1 rounded text-sm font-bold transition-all ${
+                      language === 'ua' ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-muted'
+                    }`}
+                  >
+                    UA
+                  </button>
+                  <span className="text-foreground/40">|</span>
+                  <button
+                    onClick={() => setLanguage('en')}
+                    className={`px-3 py-1 rounded text-sm font-bold transition-all ${
+                      language === 'en' ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-muted'
+                    }`}
+                  >
+                    EN
+                  </button>
+                </div>
                 <Button className="bg-primary text-primary-foreground" size="sm" asChild>
                   <a href="#contact">{t('hero.cta')}</a>
                 </Button>
