@@ -106,6 +106,7 @@ const Services: React.FC = () => {
       descKey: 'services.excise.desc',
       image: exciseStampingImage,
       altKey: 'alt.excise',
+      link: '/services/excise-marking',
     },
     {
       icon: <Warehouse className="h-6 w-6" />,
