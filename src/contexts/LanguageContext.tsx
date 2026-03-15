@@ -19,8 +19,8 @@ export const translations: Translations = {
   
   // Hero
   'hero.title': { 
-    en: 'Alcohol Logistics Europe → Ukraine', 
-    ua: 'Алкогольна логістика Європа → Україна' 
+    en: 'Alcohol Logistics Europe ↔ Ukraine', 
+    ua: 'Алкогольна логістика Європа ↔ Україна' 
   },
   'hero.subtitle': { 
     en: 'Export documents, transport, excise marking, customs clearance and delivery — all in one place.', 
