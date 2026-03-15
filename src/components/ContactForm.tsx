@@ -76,21 +76,42 @@ const ContactForm: React.FC = () => {
       return;
     }
 
-    await new Promise(resolve => setTimeout(resolve, 1000));
+    try {
+      const response = await fetch('https://formspree.io/f/xeerlrad', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
 
-    setFormData({
-      company: '',
-      email: '',
-      phone: '',
-      from: '',
-      to: '',
-      cargo: '',
-      weight: '',
-      excise: false,
-      message: '',
-    });
-    setIsSubmitting(false);
-    navigate('/thank-you');
+      if (response.ok) {
+        setFormData({
+          company: '',
+          email: '',
+          phone: '',
+          from: '',
+          to: '',
+          cargo: '',
+          weight: '',
+          excise: false,
+          message: '',
+        });
+        navigate('/thank-you');
+      } else {
+        toast({
+          title: language === 'ua' ? 'Помилка' : 'Error',
+          description: language === 'ua' ? 'Не вдалося надіслати. Спробуйте ще раз.' : 'Submission failed. Please try again.',
+          variant: 'destructive',
+        });
+      }
+    } catch {
+      toast({
+        title: language === 'ua' ? 'Помилка' : 'Error',
+        description: language === 'ua' ? 'Помилка мережі. Спробуйте ще раз.' : 'Network error. Please try again.',
+        variant: 'destructive',
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
