@@ -18,7 +18,7 @@ const Index: React.FC = () => {
         <Services />
         <Technology />
         <Clients />
-        <LogisticsMap />
+        
         <ContactForm />
       </main>
       <Footer />

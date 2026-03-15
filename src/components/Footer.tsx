@@ -59,19 +59,6 @@ const Footer: React.FC = () => {
             <p className="text-primary font-semibold text-sm mb-6">
               {t('footer.b2b')}
             </p>
-            {/* Social Links */}
-            <div className="flex items-center gap-3">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  aria-label={social.label}
-                  className="p-3 rounded-lg bg-white/10 text-white/80 hover:bg-primary hover:text-white transition-all duration-300"
-                >
-                  {social.icon}
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Quick Links */}
