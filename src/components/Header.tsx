@@ -158,13 +158,25 @@ const Header: React.FC = () => {
                 </a>
               </div>
               <div className="flex items-center justify-between pt-3">
-                <button
-                  onClick={toggleLanguage}
-                  className="flex items-center gap-2 text-foreground px-4 py-2"
-                >
-                  <Globe size={18} />
-                  <span className="uppercase font-medium">{language}</span>
-                </button>
+                <div className="flex items-center gap-1 px-4 py-2">
+                  <button
+                    onClick={() => setLanguage('ua')}
+                    className={`px-3 py-1 rounded text-sm font-bold transition-all ${
+                      language === 'ua' ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-muted'
+                    }`}
+                  >
+                    UA
+                  </button>
+                  <span className="text-foreground/40">|</span>
+                  <button
+                    onClick={() => setLanguage('en')}
+                    className={`px-3 py-1 rounded text-sm font-bold transition-all ${
+                      language === 'en' ? 'bg-primary text-primary-foreground' : 'text-foreground hover:bg-muted'
+                    }`}
+                  >
+                    EN
+                  </button>
+                </div>
                 <Button className="bg-primary text-primary-foreground" size="sm" asChild>
                   <a href="#contact">{t('hero.cta')}</a>
                 </Button>
