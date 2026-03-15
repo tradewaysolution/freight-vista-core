@@ -97,6 +97,25 @@ export const translations: Translations = {
   'meta.title': { en: 'TradeWay Solution — B2B Alcohol Logistics & Excise Labeling | Europe ↔ Ukraine', ua: 'TradeWay Solution — B2B Логістика Алкоголю та Акцизне Маркування | Європа ↔ Україна' },
   'meta.description': { en: 'B2B logistics for alcohol importers. Excise marking, bonded warehousing and cross-border freight between Europe and Ukraine. Get a free quote today.', ua: 'B2B логістика для імпортерів алкоголю. Акцизне маркування, митний склад та міжнародні перевезення між Європою та Україною. Отримайте безкоштовний розрахунок.' },
 
+  // Excise Service Page
+  'excise.page.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне Маркування та Етикетування' },
+  'excise.page.desc': { en: 'Professional excise stamp application and back-label printing for alcohol importers. We handle the entire process at our bonded warehouse in Poland.', ua: 'Професійне нанесення акцизних марок та друк контретикеток для імпортерів алкоголю. Виконуємо весь процес на митному складі в Польщі.' },
+  'excise.page.what.title': { en: 'What we do', ua: 'Що ми робимо' },
+  'excise.page.what.1': { en: 'Printing of back-labels (ingredients, translation, compliance)', ua: 'Друк контретикеток (склад, переклад, відповідність)' },
+  'excise.page.what.2': { en: 'Import processing of customer-provided excise stamps', ua: 'Оформлення імпорту наданих клієнтом акцизних марок' },
+  'excise.page.what.3': { en: 'Precise application of excise stamps on every bottle', ua: 'Точне нанесення акцизних марок на кожну пляшку' },
+  'excise.page.what.4': { en: 'Application of new 2026 DataMatrix digital excise codes', ua: 'Нанесення нових цифрових акцизних кодів DataMatrix 2026' },
+  'excise.page.what.5': { en: 'Quality control and photo reporting', ua: 'Контроль якості та фотозвітність' },
+  'excise.page.how.title': { en: 'How it works', ua: 'Як це працює' },
+  'excise.page.how.1': { en: 'You export excise stamps to our warehouse in Poland', ua: 'Ви експортуєте акцизні марки на наш склад у Польщі' },
+  'excise.page.how.2': { en: 'We process import documentation', ua: 'Ми оформлюємо імпортну документацію' },
+  'excise.page.how.3': { en: 'We print and apply back-labels', ua: 'Друкуємо та наносимо контретикетки' },
+  'excise.page.how.4': { en: 'We apply excise stamps on every bottle', ua: 'Наносимо акцизні марки на кожну пляшку' },
+  'excise.page.how.5': { en: 'Cargo is ready for shipment to Ukraine', ua: 'Вантаж готовий до відправки в Україну' },
+  'excise.page.pricing.title': { en: 'Pricing', ua: 'Ціна' },
+  'excise.page.pricing.desc': { en: 'Individual calculation based on volume, packaging type and labeling requirements. Request a free quote.', ua: 'Індивідуальний розрахунок. Запросіть безкоштовний розрахунок.' },
+  'excise.page.back': { en: '← Back to Home', ua: '← На головну' },
+
   // Image alt texts
   'alt.hero.video': { en: 'Logistics trucks on a European highway', ua: 'Логістичні вантажівки на європейській автомагістралі' },
   'alt.excise': { en: 'Excise stamp application with DataMatrix code on alcohol bottles', ua: 'Нанесення акцизної марки з кодом DataMatrix на пляшки з алкоголем' },
