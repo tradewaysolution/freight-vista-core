@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import ThankYou from "./pages/ThankYou";
 import ExciseService from "./pages/ExciseService";
 import BondedWarehouse from "./pages/BondedWarehouse";
+import CrossBorderFreight from "./pages/CrossBorderFreight";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
