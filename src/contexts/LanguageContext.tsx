@@ -116,6 +116,23 @@ export const translations: Translations = {
   'excise.page.pricing.desc': { en: 'Individual calculation based on volume, packaging type and labeling requirements. Request a free quote.', ua: 'Індивідуальний розрахунок. Запросіть безкоштовний розрахунок.' },
   'excise.page.back': { en: '← Back to Home', ua: '← На головну' },
 
+  // Bonded Warehouse Page
+  'warehouse.page.title': { en: 'Bonded Warehousing & Logistics Services', ua: 'Митний Акцизний Склад та Складські Послуги' },
+  'warehouse.page.desc': { en: 'Licensed excise bonded warehouse in Poland. Full range of warehouse services for alcohol importers with complete excise documentation support.', ua: 'Ліцензований акцизний митний склад у Польщі. Повний спектр складських послуг для імпортерів алкоголю з повним супроводом акцизної документації.' },
+  'warehouse.page.services.title': { en: 'Our Services', ua: 'Наші послуги' },
+  'warehouse.page.service.1': { en: 'Receiving goods at licensed excise bonded warehouse', ua: 'Приймання товару на ліцензований акцизний митний склад' },
+  'warehouse.page.service.2': { en: 'Full excise documentation for alcohol goods (T1, T2, CMR, excise declarations)', ua: 'Повне акцизне документування алкогольних товарів (T1, T2, CMR, акцизні декларації)' },
+  'warehouse.page.service.3': { en: 'Cargo consolidation — combine shipments from multiple European suppliers into one', ua: "Консолідація вантажів — об'єднання поставок від кількох європейських постачальників в одну" },
+  'warehouse.page.service.4': { en: 'Cargo deconsolidation — split one shipment into multiple deliveries', ua: 'Розконсолідація вантажів — розподіл однієї поставки на кілька доставок' },
+  'warehouse.page.service.5': { en: 'Transit and export documentation', ua: 'Оформлення транзитних та експортних документів' },
+  'warehouse.page.service.6': { en: 'Palletizing and cargo handling', ua: 'Палетування та вантажні роботи' },
+  'warehouse.page.service.7': { en: 'Loading and unloading operations', ua: 'Навантажувально-розвантажувальні роботи' },
+  'warehouse.page.service.8': { en: 'Sorting and repackaging', ua: 'Сортування та переупаковка' },
+  'warehouse.page.service.9': { en: 'Weighing and measuring', ua: 'Зважування та вимірювання' },
+  'warehouse.page.service.10': { en: 'Excise stamp storage on behalf of client', ua: 'Зберігання акцизних марок клієнта' },
+  'warehouse.page.service.11': { en: 'Photo and track reports for every operation', ua: 'Фото та трек-звіти по кожній операції' },
+  'warehouse.page.pricing.desc': { en: 'Individual calculation based on volume, packaging type and service requirements. Request a free quote.', ua: 'Індивідуальний розрахунок залежно від обсягу, типу упаковки та вимог до послуг. Запросіть безкоштовний розрахунок.' },
+
   // Image alt texts
   'alt.hero.video': { en: 'Logistics trucks on a European highway', ua: 'Логістичні вантажівки на європейській автомагістралі' },
   'alt.excise': { en: 'Excise stamp application with DataMatrix code on alcohol bottles', ua: 'Нанесення акцизної марки з кодом DataMatrix на пляшки з алкоголем' },

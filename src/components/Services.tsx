@@ -114,6 +114,7 @@ const Services: React.FC = () => {
       descKey: 'services.warehouse.desc',
       image: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
       altKey: 'alt.warehouse',
+      link: '/services/bonded-warehousing',
     },
     {
       icon: <Truck className="h-6 w-6" />,
