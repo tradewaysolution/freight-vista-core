@@ -24,9 +24,6 @@ const Header: React.FC = () => {
     { key: 'nav.contact', href: '#contact' },
   ];
 
-  const toggleLanguage = () => {
-    setLanguage(language === 'en' ? 'ua' : 'en');
-  };
 
   return (
     <header
