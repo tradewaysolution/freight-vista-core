@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Stamp, Warehouse, Truck, ArrowRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import exciseStampingImage from '@/assets/excise-stamping-service.jpg';
 import { useLanguage } from '@/contexts/LanguageContext';
 
