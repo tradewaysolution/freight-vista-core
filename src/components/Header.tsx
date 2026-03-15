@@ -48,7 +48,7 @@ const Header: React.FC = () => {
               <a
                 key={item.key}
                 href={item.href}
-                className={`text-sm font-medium transition-colors duration-200 hover:text-primary ${
+                className={`text-sm font-bold transition-colors duration-200 hover:text-primary ${
                   isScrolled ? 'text-foreground' : 'text-white'
                 }`}
               >
@@ -100,7 +100,7 @@ const Header: React.FC = () => {
               <span>+380 95 147 3131</span>
             </a>
             <Button
-              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow font-bold text-sm px-5"
               size="sm"
               asChild
             >
