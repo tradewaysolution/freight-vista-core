@@ -59,15 +59,29 @@ const Header: React.FC = () => {
 
           {/* Language Switcher, Contact & CTA */}
           <div className="hidden md:flex items-center gap-3">
-            <button
-              onClick={toggleLanguage}
-              className={`flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
-                isScrolled ? 'text-foreground' : 'text-white'
-              }`}
-            >
-              <Globe size={18} />
-              <span className="uppercase">{language}</span>
-            </button>
+            <div className="flex items-center gap-1">
+              <button
+                onClick={() => setLanguage('ua')}
+                className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
+                  language === 'ua'
+                    ? 'bg-primary text-primary-foreground'
+                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                }`}
+              >
+                UA
+              </button>
+              <span className={`text-sm ${isScrolled ? 'text-foreground/40' : 'text-white/40'}`}>|</span>
+              <button
+                onClick={() => setLanguage('en')}
+                className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
+                  language === 'en'
+                    ? 'bg-primary text-primary-foreground'
+                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                }`}
+              >
+                EN
+              </button>
+            </div>
             <a
               href="https://wa.me/380951473131"
               target="_blank"
