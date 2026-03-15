@@ -100,7 +100,7 @@ const Header: React.FC = () => {
               <span>+380 95 147 3131</span>
             </a>
             <Button
-              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow font-bold text-sm px-5"
               size="sm"
               asChild
             >
