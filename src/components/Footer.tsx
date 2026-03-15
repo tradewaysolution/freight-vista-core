@@ -164,7 +164,7 @@ const Footer: React.FC = () => {
           
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-white/60 text-sm">
-              © {new Date().getFullYear()} TradeWaySolution. {t('footer.rights')}
+              © 2014 TradeWaySolution. {t('footer.rights')}
             </p>
             
             {/* Back to Top */}
