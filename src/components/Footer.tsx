@@ -26,11 +26,6 @@ const Footer: React.FC = () => {
     { key: 'services.freight.title', href: '#services' },
   ];
 
-  const socialLinks = [
-    { icon: <Facebook className="h-5 w-5" />, href: '#', label: 'Facebook' },
-    { icon: <Linkedin className="h-5 w-5" />, href: '#', label: 'LinkedIn' },
-    { icon: <Instagram className="h-5 w-5" />, href: '#', label: 'Instagram' },
-  ];
 
   const contactMethods = [
     { 
