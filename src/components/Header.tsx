@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Globe, Phone, MessageCircle, Send } from 'lucide-react';
+import { Menu, X, Phone, MessageCircle, Send } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 import { Button } from './ui/button';
