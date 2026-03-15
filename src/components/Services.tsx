@@ -11,6 +11,7 @@ interface ServiceCardProps {
   image: string;
   altKey: string;
   delay: number;
+  link?: string;
 }
 
 const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay }) => {
