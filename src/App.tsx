@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import ThankYou from "./pages/ThankYou";
 import ExciseService from "./pages/ExciseService";
 import BondedWarehouse from "./pages/BondedWarehouse";
+import CrossBorderFreight from "./pages/CrossBorderFreight";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ const App = () => (
             <Route path="/thank-you" element={<ThankYou />} />
             <Route path="/services/excise-marking" element={<ExciseService />} />
             <Route path="/services/bonded-warehousing" element={<BondedWarehouse />} />
+            <Route path="/services/cross-border-freight" element={<CrossBorderFreight />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
