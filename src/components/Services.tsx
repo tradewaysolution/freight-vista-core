@@ -44,6 +44,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
       }`}
       style={{ transitionDelay: `${delay}ms` }}
+      onClick={() => link && navigate(link)}
     >
       <div className="relative h-56 overflow-hidden">
         <img
