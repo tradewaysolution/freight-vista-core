@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Linkedin, Instagram, ArrowUp, Phone, Mail, MessageCircle, Send } from 'lucide-react';
+import { ArrowUp, Phone, Mail, MessageCircle, Send } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
@@ -26,11 +26,6 @@ const Footer: React.FC = () => {
     { key: 'services.freight.title', href: '#services' },
   ];
 
-  const socialLinks = [
-    { icon: <Facebook className="h-5 w-5" />, href: '#', label: 'Facebook' },
-    { icon: <Linkedin className="h-5 w-5" />, href: '#', label: 'LinkedIn' },
-    { icon: <Instagram className="h-5 w-5" />, href: '#', label: 'Instagram' },
-  ];
 
   const contactMethods = [
     { 
@@ -64,19 +59,6 @@ const Footer: React.FC = () => {
             <p className="text-primary font-semibold text-sm mb-6">
               {t('footer.b2b')}
             </p>
-            {/* Social Links */}
-            <div className="flex items-center gap-3">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  aria-label={social.label}
-                  className="p-3 rounded-lg bg-white/10 text-white/80 hover:bg-primary hover:text-white transition-all duration-300"
-                >
-                  {social.icon}
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Quick Links */}
