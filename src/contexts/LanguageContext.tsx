@@ -134,9 +134,9 @@ export const translations: Translations = {
   'warehouse.page.pricing.desc': { en: 'Individual calculation based on volume, packaging type and service requirements. Request a free quote.', ua: 'Індивідуальний розрахунок залежно від обсягу, типу упаковки та вимог до послуг. Запросіть безкоштовний розрахунок.' },
 
   // Cross-Border Freight Page
-  'freight.page.title': { en: 'Cross-Border Freight Europe → Ukraine', ua: 'Міжнародні Перевезення Європа → Україна' },
+  'freight.page.title': { en: 'Cross-Border Freight Europe ↔ Ukraine', ua: 'Міжнародні Перевезення Європа ↔ Україна' },
   'freight.page.desc': { en: 'Regular LTL and FTL shipments from any European country to Ukraine with full documentation support for excise goods.', ua: 'Регулярні LTL та FTL перевезення з будь-якої країни Європи в Україну з повним документальним супроводом акцизних товарів.' },
-  'freight.page.service.1': { en: 'LTL and FTL transportation Europe → Ukraine', ua: 'LTL та FTL перевезення Європа → Україна' },
+  'freight.page.service.1': { en: 'LTL and FTL transportation Europe ↔ Ukraine', ua: 'LTL та FTL перевезення Європа ↔ Україна' },
   'freight.page.service.2': { en: 'Full excise cargo documentation (CMR, T1/T2, transit declarations)', ua: 'Повний пакет документів для акцизних вантажів (CMR, T1/T2, транзитні декларації)' },
   'freight.page.service.3': { en: 'Import customs clearance at Ukrainian border', ua: 'Імпортне митне оформлення на кордоні України' },
   'freight.page.service.4': { en: 'Real-time cargo tracking and client notifications', ua: 'Відстеження вантажу та повідомлення клієнта в режимі реального часу' },
