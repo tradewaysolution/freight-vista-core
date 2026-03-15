@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Stamp, Warehouse, Truck, ArrowRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import exciseStampingImage from '@/assets/excise-stamping-service.jpg';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -10,10 +11,12 @@ interface ServiceCardProps {
   image: string;
   altKey: string;
   delay: number;
+  link?: string;
 }
 
-const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay }) => {
+const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, image, altKey, delay, link }) => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const [isVisible, setIsVisible] = useState(false);
   const cardRef = useRef<HTMLDivElement>(null);
 
@@ -41,6 +44,7 @@ const ServiceCard: React.FC<ServiceCardProps> = ({ icon, titleKey, descKey, imag
         isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
       }`}
       style={{ transitionDelay: `${delay}ms` }}
+      onClick={() => link && navigate(link)}
     >
       <div className="relative h-56 overflow-hidden">
         <img
@@ -102,6 +106,7 @@ const Services: React.FC = () => {
       descKey: 'services.excise.desc',
       image: exciseStampingImage,
       altKey: 'alt.excise',
+      link: '/services/excise-marking',
     },
     {
       icon: <Warehouse className="h-6 w-6" />,
