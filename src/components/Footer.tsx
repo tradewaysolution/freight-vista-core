@@ -141,12 +141,6 @@ const Footer: React.FC = () => {
       {/* 18+ Warning & Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="container-tight py-6">
-          {/* 18+ Warning */}
-          <div className="text-center mb-4">
-            <p className="text-white/50 text-xs">
-              ⚠️ {t('footer.alcohol18')}
-            </p>
-          </div>
           
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-white/60 text-sm">
