@@ -113,7 +113,7 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
-                <span>8a Ryzka St, Kyiv, Ukraine</span>
+                <span>{t('footer.address')}</span>
               </li>
               <li className="pt-2">
                 <p className="text-sm mb-2">{language === 'ua' ? 'Месенджери:' : 'Messengers:'}</p>
@@ -150,7 +150,7 @@ const Footer: React.FC = () => {
           
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-white/60 text-sm">
-              © 2014 TradeWaySolution. {t('footer.rights')}
+              TradeWaySolution. {t('footer.rights')}
             </p>
             
             {/* Back to Top */}
