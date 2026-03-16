@@ -56,6 +56,9 @@ export const translations: Translations = {
   'tech.scale.title': { en: 'Scalability', ua: 'Масштабованість' },
   'tech.scale.desc': { en: 'Ability to process large-scale shipments with strict deadlines.', ua: 'Здатність обробляти великі партії вантажів з жорсткими дедлайнами.' },
   
+  'tech.insurance.title': { en: 'Safe & Insured', ua: 'Безпека та страхування' },
+  'tech.insurance.desc': { en: '100% financial protection for excise goods. We provide comprehensive insurance coverage that goes beyond standard CMR for all shipments.', ua: '100% фінансовий захист підакцизних товарів. Ми надаємо комплексне страхове покриття, що перевищує стандартне CMR для всіх відправлень.' },
+  
   // Clients
   'clients.label': { en: 'Trusted By', ua: 'Нам довіряють' },
   'clients.title': { en: 'Our Partners', ua: 'Наші партнери' },
