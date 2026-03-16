@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ScanLine, Camera, TrendingUp, Shield } from 'lucide-react';
+import { ScanLine, Camera, TrendingUp, Shield, Headset } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 interface TechFeature {
