@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Phone, MessageCircle, Send } from 'lucide-react';
+import { useLocation } from 'react-router-dom';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 import { Button } from './ui/button';
@@ -8,6 +9,11 @@ const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
+  const location = useLocation();
+  const isHomePage = location.pathname === '/';
+
+  // On non-home pages, always use the solid header style
+  const useSolidHeader = !isHomePage || isScrolled;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -28,7 +34,7 @@ const Header: React.FC = () => {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+        useSolidHeader
           ? 'bg-background/95 backdrop-blur-md shadow-card border-b border-border'
           : 'bg-transparent'
       }`}
@@ -36,7 +42,7 @@ const Header: React.FC = () => {
       <div className="container-tight">
         <div className="flex items-center justify-between h-20">
           <a href="#home" className="flex-shrink-0">
-            <Logo variant={isScrolled ? 'dark' : 'light'} />
+            <Logo variant={useSolidHeader ? 'dark' : 'light'} />
           </a>
 
           {/* Desktop Navigation */}
@@ -46,7 +52,7 @@ const Header: React.FC = () => {
                 key={item.key}
                 href={item.href}
                 className={`text-sm font-bold transition-colors duration-200 hover:text-primary ${
-                  isScrolled ? 'text-foreground' : 'text-white'
+                  useSolidHeader ? 'text-foreground' : 'text-white'
                 }`}
               >
                 {t(item.key)}
@@ -62,18 +68,18 @@ const Header: React.FC = () => {
                 className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
                   language === 'ua'
                     ? 'bg-primary text-primary-foreground'
-                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                    : useSolidHeader ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
                 }`}
               >
                 UA
               </button>
-              <span className={`text-sm ${isScrolled ? 'text-foreground/40' : 'text-white/40'}`}>|</span>
+              <span className={`text-sm ${useSolidHeader ? 'text-foreground/40' : 'text-white/40'}`}>|</span>
               <button
                 onClick={() => setLanguage('en')}
                 className={`px-2 py-1 rounded text-sm font-bold transition-all duration-200 ${
                   language === 'en'
                     ? 'bg-primary text-primary-foreground'
-                    : isScrolled ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
+                    : useSolidHeader ? 'text-foreground hover:bg-primary/10' : 'text-white/70 hover:bg-white/10'
                 }`}
               >
                 EN
@@ -84,7 +90,7 @@ const Header: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
-                isScrolled ? 'text-foreground' : 'text-white'
+                useSolidHeader ? 'text-foreground' : 'text-white'
               }`}
               title="WhatsApp"
             >
@@ -95,7 +101,7 @@ const Header: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
-                isScrolled ? 'text-foreground' : 'text-white'
+                useSolidHeader ? 'text-foreground' : 'text-white'
               }`}
               title="Telegram"
             >
@@ -104,7 +110,7 @@ const Header: React.FC = () => {
             <a
               href="tel:+380951473131"
               className={`flex items-center gap-1.5 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
-                isScrolled ? 'text-foreground' : 'text-white'
+                useSolidHeader ? 'text-foreground' : 'text-white'
               }`}
             >
               <Phone size={16} />
@@ -123,7 +129,7 @@ const Header: React.FC = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className={`md:hidden p-2 ${isScrolled ? 'text-foreground' : 'text-white'}`}
+            className={`md:hidden p-2 ${useSolidHeader ? 'text-foreground' : 'text-white'}`}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
