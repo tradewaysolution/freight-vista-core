@@ -59,6 +59,9 @@ export const translations: Translations = {
   'tech.insurance.title': { en: 'Safe & Insured', ua: 'Безпека та страхування' },
   'tech.insurance.desc': { en: '100% financial protection for excise goods. We provide comprehensive insurance coverage that goes beyond standard CMR for all shipments.', ua: '100% фінансовий захист підакцизних товарів. Ми надаємо комплексне страхове покриття, що перевищує стандартне CMR для всіх відправлень.' },
   
+  'tech.support.title': { en: '24/7 Dedicated Support', ua: 'Підтримка 24/7' },
+  'tech.support.desc': { en: 'Real-time communication and support at every stage. We are available 24/7 to provide updates on your excise cargo.', ua: 'Комунікація та підтримка в реальному часі на кожному етапі. Ми доступні 24/7 для надання оновлень щодо вашого підакцизного вантажу.' },
+  
   // Clients
   'clients.label': { en: 'Trusted By', ua: 'Нам довіряють' },
   'clients.title': { en: 'Our Partners', ua: 'Наші партнери' },
