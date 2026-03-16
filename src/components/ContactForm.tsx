@@ -51,7 +51,7 @@ const ContactForm: React.FC = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    if (!formData.email.trim() || !formData.cargo.trim() || !formData.weight.trim() || !formData.from.trim() || !formData.to.trim()) {
+    if (!formData.email.trim() || !formData.phone.trim()) {
       toast({
         title: language === 'ua' ? 'Помилка' : 'Error',
         description: language === 'ua' ? 'Будь ласка, заповніть обов\'язкові поля' : 'Please fill in required fields',
