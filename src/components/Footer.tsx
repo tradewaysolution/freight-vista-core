@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Phone, Mail, MessageCircle, Send } from 'lucide-react';
+import { ArrowUp, Phone, Mail, MessageCircle, Send, MapPin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
