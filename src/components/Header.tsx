@@ -109,6 +109,7 @@ const Header: React.FC = () => {
             >
               <Phone size={16} />
               <span>+380 95 147 3131</span>
+              <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
             </a>
             <Button
               className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow font-bold text-sm px-5"
