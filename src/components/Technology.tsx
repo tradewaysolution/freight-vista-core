@@ -51,6 +51,11 @@ const Technology: React.FC = () => {
       titleKey: 'tech.insurance.title',
       descKey: 'tech.insurance.desc',
     },
+    {
+      icon: <Headset className="h-8 w-8" />,
+      titleKey: 'tech.support.title',
+      descKey: 'tech.support.desc',
+    },
   ];
 
   return (
