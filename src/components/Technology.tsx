@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ScanLine, Camera, TrendingUp } from 'lucide-react';
+import { ScanLine, Camera, TrendingUp, Shield } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 interface TechFeature {
@@ -46,6 +46,11 @@ const Technology: React.FC = () => {
       titleKey: 'tech.scale.title',
       descKey: 'tech.scale.desc',
     },
+    {
+      icon: <Shield className="h-8 w-8" />,
+      titleKey: 'tech.insurance.title',
+      descKey: 'tech.insurance.desc',
+    },
   ];
 
   return (
@@ -65,7 +70,7 @@ const Technology: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((feature, index) => (
             <div
               key={feature.titleKey}
