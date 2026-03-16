@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Phone, Mail, MessageCircle, Send } from 'lucide-react';
+import { ArrowUp, Phone, Mail, MessageCircle, Send, MapPin } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
@@ -110,6 +110,10 @@ const Footer: React.FC = () => {
                 <a href={`mailto:${EMAIL}`} className="hover:text-primary transition-colors">
                   {EMAIL}
                 </a>
+              </li>
+              <li className="flex items-start gap-2">
+                <MapPin className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                <span>8a Ryzka St, Kyiv, Ukraine</span>
               </li>
               <li className="pt-2">
                 <p className="text-sm mb-2">{language === 'ua' ? 'Месенджери:' : 'Messengers:'}</p>
