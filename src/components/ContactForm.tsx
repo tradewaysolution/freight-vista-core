@@ -18,15 +18,12 @@ const ContactForm: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
 
   const [formData, setFormData] = useState({
-    company: '',
     email: '',
-    phone: '',
     from: '',
     to: '',
     cargo: '',
     weight: '',
-    excise: false,
-    message: '',
+    company: '',
   });
 
   useEffect(() => {
