@@ -4,8 +4,6 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import { useNavigate } from 'react-router-dom';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
-import { Textarea } from './ui/textarea';
-import { Checkbox } from './ui/checkbox';
 import { Label } from './ui/label';
 import { useToast } from '@/hooks/use-toast';
 
@@ -43,7 +41,7 @@ const ContactForm: React.FC = () => {
     return () => observer.disconnect();
   }, []);
 
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
@@ -52,7 +50,7 @@ const ContactForm: React.FC = () => {
     e.preventDefault();
     setIsSubmitting(true);
 
-    if (!formData.company.trim() || !formData.email.trim() || !formData.phone.trim()) {
+    if (!formData.email.trim() || !formData.cargo.trim() || !formData.weight.trim() || !formData.from.trim() || !formData.to.trim()) {
       toast({
         title: language === 'ua' ? 'Помилка' : 'Error',
         description: language === 'ua' ? 'Будь ласка, заповніть обов\'язкові поля' : 'Please fill in required fields',
@@ -81,17 +79,7 @@ const ContactForm: React.FC = () => {
       });
 
       if (response.ok) {
-        setFormData({
-          company: '',
-          email: '',
-          phone: '',
-          from: '',
-          to: '',
-          cargo: '',
-          weight: '',
-          excise: false,
-          message: '',
-        });
+        setFormData({ email: '', from: '', to: '', cargo: '', weight: '', company: '' });
         navigate('/thank-you');
       } else {
         toast({
@@ -144,51 +132,19 @@ const ContactForm: React.FC = () => {
 
           {/* Form */}
           <div className={`transition-all duration-700 delay-200 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
-            <form onSubmit={handleSubmit} className="bg-card rounded-2xl p-8 shadow-lg border border-border">
-              <div className="grid gap-6">
-                <div className="grid sm:grid-cols-2 gap-4">
-                  <div>
-                    <Label htmlFor="company" className="text-foreground mb-2 block">
-                      {t('contact.name')} *
-                    </Label>
-                    <Input
-                      id="company"
-                      name="company"
-                      value={formData.company}
-                      onChange={handleInputChange}
-                      placeholder={language === 'ua' ? 'Ваша компанія' : 'Your company'}
-                      className="bg-background"
-                      required
-                    />
-                  </div>
-                  <div>
-                    <Label htmlFor="email" className="text-foreground mb-2 block">
-                      {t('contact.email')} *
-                    </Label>
-                    <Input
-                      id="email"
-                      name="email"
-                      type="email"
-                      value={formData.email}
-                      onChange={handleInputChange}
-                      placeholder="email@company.com"
-                      className="bg-background"
-                      required
-                    />
-                  </div>
-                </div>
-
+            <form onSubmit={handleSubmit} className="bg-card rounded-2xl p-6 shadow-lg border border-border">
+              <div className="grid gap-4">
                 <div>
-                  <Label htmlFor="phone" className="text-foreground mb-2 block">
-                    {t('contact.phone')} *
+                  <Label htmlFor="email" className="text-foreground mb-1.5 block">
+                    {t('contact.email')} *
                   </Label>
                   <Input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    value={formData.phone}
+                    id="email"
+                    name="email"
+                    type="email"
+                    value={formData.email}
                     onChange={handleInputChange}
-                    placeholder="+353... / +380..."
+                    placeholder="email@company.com"
                     className="bg-background"
                     required
                   />
@@ -196,8 +152,8 @@ const ContactForm: React.FC = () => {
 
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
-                    <Label htmlFor="from" className="text-foreground mb-2 block">
-                      {t('contact.from')}
+                    <Label htmlFor="from" className="text-foreground mb-1.5 block">
+                      {t('contact.from')} *
                     </Label>
                     <Input
                       id="from"
@@ -206,11 +162,12 @@ const ContactForm: React.FC = () => {
                       onChange={handleInputChange}
                       placeholder={language === 'ua' ? 'Європа, Дублін' : 'Europe, Dublin'}
                       className="bg-background"
+                      required
                     />
                   </div>
                   <div>
-                    <Label htmlFor="to" className="text-foreground mb-2 block">
-                      {t('contact.to')}
+                    <Label htmlFor="to" className="text-foreground mb-1.5 block">
+                      {t('contact.to')} *
                     </Label>
                     <Input
                       id="to"
@@ -219,14 +176,15 @@ const ContactForm: React.FC = () => {
                       onChange={handleInputChange}
                       placeholder={language === 'ua' ? 'Україна, Київ' : 'Ukraine, Kyiv'}
                       className="bg-background"
+                      required
                     />
                   </div>
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
-                    <Label htmlFor="cargo" className="text-foreground mb-2 block">
-                      {t('contact.cargo')}
+                    <Label htmlFor="cargo" className="text-foreground mb-1.5 block">
+                      {t('contact.cargo')} *
                     </Label>
                     <Input
                       id="cargo"
@@ -235,11 +193,12 @@ const ContactForm: React.FC = () => {
                       onChange={handleInputChange}
                       placeholder={language === 'ua' ? 'Віскі, лікери...' : 'Whiskey, liqueurs...'}
                       className="bg-background"
+                      required
                     />
                   </div>
                   <div>
-                    <Label htmlFor="weight" className="text-foreground mb-2 block">
-                      {t('contact.weight')}
+                    <Label htmlFor="weight" className="text-foreground mb-1.5 block">
+                      {t('contact.weight')} *
                     </Label>
                     <Input
                       id="weight"
@@ -248,32 +207,22 @@ const ContactForm: React.FC = () => {
                       onChange={handleInputChange}
                       placeholder={language === 'ua' ? '33 палети / 500 ящиків' : '33 pallets / 500 cases'}
                       className="bg-background"
+                      required
                     />
                   </div>
                 </div>
 
-                <div className="flex items-center gap-3">
-                  <Checkbox
-                    id="excise"
-                    checked={formData.excise}
-                    onCheckedChange={(checked) => setFormData(prev => ({ ...prev, excise: checked === true }))}
-                  />
-                  <Label htmlFor="excise" className="text-foreground cursor-pointer">
-                    {t('contact.excise')}
-                  </Label>
-                </div>
-
                 <div>
-                  <Label htmlFor="message" className="text-foreground mb-2 block">
-                    {t('contact.message')}
+                  <Label htmlFor="company" className="text-muted-foreground mb-1.5 block text-xs">
+                    {t('contact.name')} ({language === 'ua' ? 'необов\'язково' : 'optional'})
                   </Label>
-                  <Textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
+                  <Input
+                    id="company"
+                    name="company"
+                    value={formData.company}
                     onChange={handleInputChange}
-                    placeholder={language === 'ua' ? 'Додаткова інформація...' : 'Additional information...'}
-                    className="bg-background min-h-[100px]"
+                    placeholder={language === 'ua' ? 'Ваша компанія' : 'Your company'}
+                    className="bg-background"
                   />
                 </div>
 
@@ -281,7 +230,7 @@ const ContactForm: React.FC = () => {
                   type="submit"
                   size="lg"
                   disabled={isSubmitting}
-                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 py-6 text-lg shadow-glow group"
+                  className="w-full bg-primary text-primary-foreground hover:bg-primary/90 py-5 text-lg shadow-glow group"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center gap-2">
