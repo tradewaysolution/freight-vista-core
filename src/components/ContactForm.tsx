@@ -80,7 +80,7 @@ const ContactForm: React.FC = () => {
       });
 
       if (response.ok) {
-        setFormData({ email: '', from: '', to: '', cargo: '', weight: '', company: '' });
+        setFormData({ phone: '', email: '', from: '', to: '', cargo: '', weight: '', company: '' });
         navigate('/thank-you');
       } else {
         toast({
