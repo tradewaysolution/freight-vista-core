@@ -16,6 +16,7 @@ const ContactForm: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
 
   const [formData, setFormData] = useState({
+    phone: '',
     email: '',
     from: '',
     to: '',
