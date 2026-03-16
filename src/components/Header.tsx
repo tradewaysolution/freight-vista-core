@@ -147,6 +147,7 @@ const Header: React.FC = () => {
                 <a href="tel:+380951473131" className="flex items-center gap-1.5 text-foreground text-sm">
                   <Phone size={16} />
                   +380 95 147 3131
+                  <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
                 </a>
                 <a href="https://wa.me/380951473131" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
                   <MessageCircle size={18} />
