@@ -20,35 +20,35 @@ export const translations: Translations = {
   // Hero
   'hero.title': { 
     en: 'Alcohol Logistics Europe ↔ Ukraine', 
-    ua: 'Алкогольна логістика Європа ↔ Україна' 
+    ua: 'Логістика алкоголю Європа ↔ Україна' 
   },
   'hero.subtitle': { 
-    en: 'Export documents, transport, excise marking, customs clearance and delivery — all in one place.', 
-    ua: 'Експортні документи, транспорт, акцизне маркування, митне оформлення та доставка — все в одному місці.' 
+    en: 'Alcohol import logistics from Europe to Ukraine: excise marking, bonded warehouse in Poland, customs clearance and delivery — all in one place.', 
+    ua: 'Імпорт алкоголю з Європи в Україну: акцизне маркування, митне складування в Польщі, митне оформлення та доставка — все в одному місці.' 
   },
   'hero.cta': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
-  'hero.badge': { en: 'Full Service Freight Forwarding', ua: 'Фрейт Форвардинг під ключ' },
+  'hero.badge': { en: 'Freight Forwarding Alcohol Ukraine', ua: 'Логістика алкоголю Україна — під ключ' },
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
-  'services.subtitle': { en: 'End-to-end logistics for excise goods between Europe, Poland, and Ukraine', ua: 'Комплексна логістика підакцизних товарів між Європою, Польщею та Україною' },
+  'services.subtitle': { en: 'End-to-end alcohol logistics and freight forwarding between Europe, Poland, and Ukraine', ua: 'Комплексна логістика алкоголю та міжнародні перевезення між Європою, Польщею та Україною' },
   
   'services.excise.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне маркування та етикетування' },
-  'services.excise.desc': { en: 'High-precision application of customer-provided excise stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне нанесення наданих клієнтом акцизних марок, включаючи нові цифрові коди DataMatrix 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
+  'services.excise.desc': { en: 'High-precision excise marking for alcohol with customer-provided stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне акцизне маркування алкоголю наданими клієнтом марками, включаючи нові DataMatrix акцизні марки 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
   
   'services.warehouse.title': { en: 'Bonded Warehousing', ua: 'Митне складування' },
-  'services.warehouse.desc': { en: 'Strategic consolidation hubs in Europe and Poland. Secure storage, palletizing, and cargo handling under customs control.', ua: 'Стратегічні консолідаційні хаби в Європі та Польщі. Безпечне зберігання, палетизація та обробка вантажів під митним контролем.' },
+  'services.warehouse.desc': { en: 'Bonded warehouse in Poland for alcohol storage and consolidation. Secure palletizing and cargo handling under customs control for alcohol import logistics.', ua: 'Митне складування алкоголю в Польщі — зберігання та консолідація. Безпечна палетизація та обробка вантажів під митним контролем для імпорту алкоголю з Європи.' },
   
   'services.freight.title': { en: 'Cross-Border Freight', ua: 'Міжнародні перевезення' },
-  'services.freight.desc': { en: 'Regular dedicated routes for excise goods between Europe, Poland, and Ukraine. Full documentation support.', ua: 'Регулярні виділені маршрути для підакцизних товарів між Європою, Польщею та Україною. Повна підтримка документації.' },
+  'services.freight.desc': { en: 'Dedicated freight forwarding for alcohol between Europe and Ukraine. Regular routes for excise goods with full documentation support.', ua: 'Виділені міжнародні перевезення алкоголю між Європою та Україною. Регулярні маршрути для підакцизних товарів з повною підтримкою документації.' },
   
   // Technology
   'tech.title': { en: 'Quality & Technology', ua: 'Якість і технології' },
   'tech.subtitle': { en: 'Modern equipment and processes ensuring 100% compliance', ua: 'Сучасне обладнання та процеси, що забезпечують 100% відповідність' },
   
   'tech.digital.title': { en: 'Digital Verification', ua: 'Цифрова верифікація' },
-  'tech.digital.desc': { en: 'Equipment for scanning and verifying 2026 Digital Excise Stamps (DataMatrix) to ensure 100% accuracy.', ua: 'Обладнання для сканування та верифікації цифрових акцизних марок 2026 (DataMatrix) для забезпечення 100% точності.' },
+  'tech.digital.desc': { en: 'Equipment for scanning and verifying 2026 DataMatrix digital excise stamps on alcohol bottles to ensure 100% accuracy and compliance.', ua: 'Обладнання для сканування та верифікації DataMatrix акцизних марок 2026 на пляшках з алкоголем для забезпечення 100% точності та відповідності.' },
   
   'tech.inventory.title': { en: 'Real-time Inventory', ua: 'Інвентаризація в реальному часі' },
   'tech.inventory.desc': { en: 'Photo-reports of incoming/outgoing pallets and precise tracking of excise stamp consumption.', ua: 'Фотозвіти вхідних/вихідних палет та точне відстеження витрат акцизних марок.' },
