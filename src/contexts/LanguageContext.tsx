@@ -48,7 +48,7 @@ export const translations: Translations = {
   'tech.subtitle': { en: 'Modern equipment and processes ensuring 100% compliance', ua: 'Сучасне обладнання та процеси, що забезпечують 100% відповідність' },
   
   'tech.digital.title': { en: 'Digital Verification', ua: 'Цифрова верифікація' },
-  'tech.digital.desc': { en: 'Equipment for scanning and verifying 2026 Digital Excise Stamps (DataMatrix) to ensure 100% accuracy.', ua: 'Обладнання для сканування та верифікації цифрових акцизних марок 2026 (DataMatrix) для забезпечення 100% точності.' },
+  'tech.digital.desc': { en: 'Equipment for scanning and verifying 2026 DataMatrix digital excise stamps on alcohol bottles to ensure 100% accuracy and compliance.', ua: 'Обладнання для сканування та верифікації DataMatrix акцизних марок 2026 на пляшках з алкоголем для забезпечення 100% точності та відповідності.' },
   
   'tech.inventory.title': { en: 'Real-time Inventory', ua: 'Інвентаризація в реальному часі' },
   'tech.inventory.desc': { en: 'Photo-reports of incoming/outgoing pallets and precise tracking of excise stamp consumption.', ua: 'Фотозвіти вхідних/вихідних палет та точне відстеження витрат акцизних марок.' },
