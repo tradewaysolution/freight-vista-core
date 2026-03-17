@@ -20,15 +20,15 @@ export const translations: Translations = {
   // Hero
   'hero.title': { 
     en: 'Alcohol Logistics Europe ↔ Ukraine', 
-    ua: 'Алкогольна логістика Європа ↔ Україна' 
+    ua: 'Логістика алкоголю Європа ↔ Україна' 
   },
   'hero.subtitle': { 
-    en: 'Export documents, transport, excise marking, customs clearance and delivery — all in one place.', 
-    ua: 'Експортні документи, транспорт, акцизне маркування, митне оформлення та доставка — все в одному місці.' 
+    en: 'Alcohol import logistics from Europe to Ukraine: excise marking, bonded warehouse in Poland, customs clearance and delivery — all in one place.', 
+    ua: 'Імпорт алкоголю з Європи в Україну: акцизне маркування, митне складування в Польщі, митне оформлення та доставка — все в одному місці.' 
   },
   'hero.cta': { en: 'Get a Logistics Quote', ua: 'Отримати розрахунок логістики' },
   'hero.cta.secondary': { en: 'Our Services', ua: 'Наші послуги' },
-  'hero.badge': { en: 'Full Service Freight Forwarding', ua: 'Фрейт Форвардинг під ключ' },
+  'hero.badge': { en: 'Freight Forwarding Alcohol Ukraine', ua: 'Логістика алкоголю Україна — під ключ' },
   
   // Services
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
