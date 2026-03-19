@@ -104,10 +104,10 @@ export const translations: Translations = {
   'meta.description': { en: 'B2B logistics for alcohol importers. Excise marking, bonded warehousing and cross-border freight between Europe and Ukraine. Get a free quote today.', ua: 'B2B логістика для імпортерів алкоголю. Акцизне маркування, митний склад та міжнародні перевезення між Європою та Україною. Отримайте безкоштовний розрахунок.' },
 
   // Excise Service Page
-  'excise.page.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне Маркування та Етикетування' },
-  'excise.page.desc': { en: 'Professional excise stamp application and back-label printing for alcohol importers. We handle the entire process at our bonded warehouse in Poland.', ua: 'Професійне нанесення акцизних марок та друк контретикеток для імпортерів алкоголю. Виконуємо весь процес на митному складі в Польщі.' },
+  'excise.page.title': { en: 'Excise Marking & Back-Labeling', ua: 'Акцизне Маркування та Контрэтикетирование' },
+  'excise.page.desc': { en: 'Professional excise stamp application and back-label printing for alcohol importers. We handle the entire process at our bonded warehouse in Poland.', ua: 'Професійне нанесення акцизних марок та друк контрэтикеток для імпортерів алкоголю. Виконуємо весь процес на митному складі в Польщі.' },
   'excise.page.what.title': { en: 'What we do', ua: 'Що ми робимо' },
-  'excise.page.what.1': { en: 'Printing of back-labels (ingredients, translation, compliance)', ua: 'Друк контретикеток (склад, переклад, відповідність)' },
+  'excise.page.what.1': { en: 'Printing of back-labels (ingredients, translation, compliance)', ua: 'Друк контрэтикеток (склад, переклад, відповідність)' },
   'excise.page.what.2': { en: 'Import processing of customer-provided excise stamps', ua: 'Оформлення імпорту наданих клієнтом акцизних марок' },
   'excise.page.what.3': { en: 'Precise application of excise stamps on every bottle', ua: 'Точне нанесення акцизних марок на кожну пляшку' },
   'excise.page.what.4': { en: 'Application of new 2026 DataMatrix digital excise codes', ua: 'Нанесення нових цифрових акцизних кодів DataMatrix 2026' },
