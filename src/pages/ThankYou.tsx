@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle, ArrowLeft, MessageCircle, Send, Phone } from 'lucide-react';
+import { CheckCircle, ArrowLeft, Send, Phone } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
