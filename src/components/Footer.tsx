@@ -29,11 +29,6 @@ const Footer: React.FC = () => {
 
   const contactMethods = [
     { 
-      icon: <MessageCircle className="h-4 w-4" />, 
-      label: 'WhatsApp', 
-      href: `https://wa.me/${PHONE_NUMBER}` 
-    },
-    { 
       icon: <Phone className="h-4 w-4" />, 
       label: 'Viber', 
       href: `viber://chat?number=%2B${PHONE_NUMBER}` 
