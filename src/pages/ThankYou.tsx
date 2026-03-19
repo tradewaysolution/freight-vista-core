@@ -47,7 +47,7 @@ const ThankYouContent: React.FC = () => {
                   WhatsApp
                 </a>
                 <a
-                  href={`https://t.me/+${PHONE_NUMBER}`}
+                  href="https://t.me/tradewaysolution"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/10 text-blue-600 hover:bg-blue-500/20 transition-colors"
