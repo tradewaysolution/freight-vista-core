@@ -60,7 +60,7 @@ const ThankYouContent: React.FC = () => {
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                 >
                   <Phone className="h-4 w-4" />
-                  +380 95 147 3131
+                  +380 91 481 91 92
                 </a>
               </div>
             </div>
