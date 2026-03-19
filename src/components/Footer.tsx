@@ -3,7 +3,7 @@ import { ArrowUp, Phone, Mail, MessageCircle, Send, MapPin } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
-const PHONE_NUMBER = '380951473131';
+const PHONE_NUMBER = '380914819192';
 const EMAIL = 'info@tradewaysolution.com';
 
 const Footer: React.FC = () => {
