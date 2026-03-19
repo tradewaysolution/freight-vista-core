@@ -5,7 +5,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Button } from '@/components/ui/button';
 
-const PHONE_NUMBER = '380951473131';
+const PHONE_NUMBER = '380914819192';
 
 const ThankYouContent: React.FC = () => {
   const { language } = useLanguage();
