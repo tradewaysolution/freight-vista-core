@@ -86,7 +86,7 @@ const Header: React.FC = () => {
               </button>
             </div>
             <a
-              href="https://wa.me/380951473131"
+              href="https://wa.me/380914819192"
               target="_blank"
               rel="noopener noreferrer"
               className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
@@ -97,7 +97,7 @@ const Header: React.FC = () => {
               <MessageCircle size={18} />
             </a>
             <a
-              href="https://t.me/+380951473131"
+              href="https://t.me/tradewaysolution"
               target="_blank"
               rel="noopener noreferrer"
               className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
@@ -108,13 +108,13 @@ const Header: React.FC = () => {
               <Send size={18} />
             </a>
             <a
-              href="tel:+380951473131"
+              href="tel:+380914819192"
               className={`flex items-center gap-1.5 px-3 py-2 rounded-md text-sm font-medium transition-all duration-200 hover:bg-primary/10 ${
                 useSolidHeader ? 'text-foreground' : 'text-white'
               }`}
             >
               <Phone size={16} />
-              <span>+380 95 147 3131</span>
+              <span>+380 91 481 91 92</span>
               <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
             </a>
             <Button
@@ -150,15 +150,15 @@ const Header: React.FC = () => {
                 </a>
               ))}
               <div className="flex items-center gap-3 pt-4 border-t border-border mt-2">
-                <a href="tel:+380951473131" className="flex items-center gap-1.5 text-foreground text-sm">
+                <a href="tel:+380914819192" className="flex items-center gap-1.5 text-foreground text-sm">
                   <Phone size={16} />
-                  +380 95 147 3131
+                  +380 91 481 91 92
                   <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
                 </a>
-                <a href="https://wa.me/380951473131" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
+                <a href="https://wa.me/380914819192" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
                   <MessageCircle size={18} />
                 </a>
-                <a href="https://t.me/+380951473131" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
+                <a href="https://t.me/tradewaysolution" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
                   <Send size={18} />
                 </a>
               </div>

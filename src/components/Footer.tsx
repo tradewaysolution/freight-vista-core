@@ -3,7 +3,7 @@ import { ArrowUp, Phone, Mail, MessageCircle, Send, MapPin } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
 
-const PHONE_NUMBER = '380951473131';
+const PHONE_NUMBER = '380914819192';
 const EMAIL = 'info@tradewaysolution.com';
 
 const Footer: React.FC = () => {
@@ -41,7 +41,7 @@ const Footer: React.FC = () => {
     { 
       icon: <Send className="h-4 w-4" />, 
       label: 'Telegram', 
-      href: `https://t.me/+${PHONE_NUMBER}` 
+      href: 'https://t.me/tradewaysolution' 
     },
   ];
 
@@ -102,7 +102,7 @@ const Footer: React.FC = () => {
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary" />
                 <a href={`tel:+${PHONE_NUMBER}`} className="hover:text-primary transition-colors">
-                  +380 95 147 3131
+                  +380 91 481 91 92
                 </a>
               </li>
               <li className="flex items-center gap-2">
