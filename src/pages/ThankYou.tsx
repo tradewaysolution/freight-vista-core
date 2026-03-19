@@ -1,5 +1,5 @@
 import React from 'react';
-import { CheckCircle, ArrowLeft, MessageCircle, Send, Phone } from 'lucide-react';
+import { CheckCircle, ArrowLeft, Send, Phone } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -37,15 +37,6 @@ const ThankYouContent: React.FC = () => {
                 {language === 'ua' ? 'Зв\'яжіться з нами швидше:' : 'Reach us faster:'}
               </p>
               <div className="flex items-center justify-center gap-3">
-                <a
-                  href={`https://wa.me/${PHONE_NUMBER}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-green-500/10 text-green-600 hover:bg-green-500/20 transition-colors"
-                >
-                  <MessageCircle className="h-4 w-4" />
-                  WhatsApp
-                </a>
                 <a
                   href="https://t.me/tradewaysolution"
                   target="_blank"

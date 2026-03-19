@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Phone, MessageCircle, Send } from 'lucide-react';
+import { Menu, X, Phone, Send } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import { useLanguage } from '@/contexts/LanguageContext';
 import Logo from './Logo';
@@ -86,17 +86,6 @@ const Header: React.FC = () => {
               </button>
             </div>
             <a
-              href="https://wa.me/380914819192"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
-                useSolidHeader ? 'text-foreground' : 'text-white'
-              }`}
-              title="WhatsApp"
-            >
-              <MessageCircle size={18} />
-            </a>
-            <a
               href="https://t.me/tradewaysolution"
               target="_blank"
               rel="noopener noreferrer"
@@ -154,9 +143,6 @@ const Header: React.FC = () => {
                   <Phone size={16} />
                   +380 91 481 91 92
                   <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
-                </a>
-                <a href="https://wa.me/380914819192" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
-                  <MessageCircle size={18} />
                 </a>
                 <a href="https://t.me/tradewaysolution" target="_blank" rel="noopener noreferrer" className="p-2 text-foreground hover:text-primary">
                   <Send size={18} />
