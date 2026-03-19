@@ -34,8 +34,8 @@ export const translations: Translations = {
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
   'services.subtitle': { en: 'End-to-end alcohol logistics and freight forwarding between Europe, Poland, and Ukraine', ua: 'Комплексна логістика алкоголю та міжнародні перевезення між Європою, Польщею та Україною' },
   
-  'services.excise.title': { en: 'Excise Marking & Labeling', ua: 'Акцизне маркування та етикетування' },
-  'services.excise.desc': { en: 'High-precision excise marking for alcohol with customer-provided stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне акцизне маркування алкоголю наданими клієнтом марками, включаючи нові DataMatrix акцизні марки 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
+  'services.excise.title': { en: 'Excise Marking & Back-Labeling', ua: 'Акцизне маркування та контрэтикетирование' },
+  'services.excise.desc': { en: 'High-precision excise marking for alcohol with customer-provided stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне акцизне маркування алкоголю наданими клієнтом марками, включаючи нові DataMatrix акцизні марки 2026. Друк та нанесення контрэтикеток відповідно до вимог (переклад/склад).' },
   
   'services.warehouse.title': { en: 'Bonded Warehousing', ua: 'Митне складування' },
   'services.warehouse.desc': { en: 'Bonded warehouse in Poland for alcohol storage and consolidation. Secure palletizing and cargo handling under customs control for alcohol import logistics.', ua: 'Митне складування алкоголю в Польщі — зберігання та консолідація. Безпечна палетизація та обробка вантажів під митним контролем для імпорту алкоголю з Європи.' },
