@@ -115,7 +115,7 @@ export const translations: Translations = {
   'excise.page.how.title': { en: 'How it works', ua: 'Як це працює' },
   'excise.page.how.1': { en: 'You export excise stamps to our warehouse in Poland', ua: 'Ви експортуєте акцизні марки на наш склад у Польщі' },
   'excise.page.how.2': { en: 'We process import documentation', ua: 'Ми оформлюємо імпортну документацію' },
-  'excise.page.how.3': { en: 'We print and apply back-labels', ua: 'Друкуємо та наносимо контретикетки' },
+  'excise.page.how.3': { en: 'We print and apply back-labels', ua: 'Друкуємо та наносимо контрэтикетки' },
   'excise.page.how.4': { en: 'We apply excise stamps on every bottle', ua: 'Наносимо акцизні марки на кожну пляшку' },
   'excise.page.how.5': { en: 'Cargo is ready for shipment to Ukraine', ua: 'Вантаж готовий до відправки в Україну' },
   'excise.page.pricing.title': { en: 'Pricing', ua: 'Ціна' },
