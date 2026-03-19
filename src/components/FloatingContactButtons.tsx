@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { MessageCircle, Phone, X, Send } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
-const PHONE_NUMBER = '380951473131';
+const PHONE_NUMBER = '380914819192';
 
 const FloatingContactButtons: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
