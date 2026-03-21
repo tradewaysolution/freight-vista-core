@@ -14,6 +14,7 @@ import staritskyLevitskyLogo from '@/assets/clients/staritsky-levitsky-logo.png'
 import clubMateLogo from '@/assets/clients/club-mate-logo.png';
 import mcconnellsLogo from '@/assets/clients/mcconnells-logo.jpg';
 import fercullenLogo from '@/assets/clients/fercullen-logo.jpg';
+import wostokLogo from '@/assets/clients/wostok-logo.png';
 
 interface Client {
   name: string;
@@ -21,30 +22,13 @@ interface Client {
 }
 
 const clients: Client[] = [
-  {
-    name: 'Distil 9',
-    logo: distil9Logo,
-  },
-  {
-    name: 'Zielinski & Rozen',
-    logo: zielinskiRozenLogo,
-  },
-  {
-    name: 'Staritsky & Levitsky',
-    logo: staritskyLevitskyLogo,
-  },
-  {
-    name: 'Club Mate',
-    logo: clubMateLogo,
-  },
-  {
-    name: "McConnell's Irish Whisky",
-    logo: mcconnellsLogo,
-  },
-  {
-    name: 'Fercullen Irish Whiskey',
-    logo: fercullenLogo,
-  },
+  { name: 'Distil 9', logo: distil9Logo },
+  { name: 'Zielinski & Rozen', logo: zielinskiRozenLogo },
+  { name: 'Staritsky & Levitsky', logo: staritskyLevitskyLogo },
+  { name: 'Club Mate', logo: clubMateLogo },
+  { name: "McConnell's Irish Whisky", logo: mcconnellsLogo },
+  { name: 'Fercullen Irish Whiskey', logo: fercullenLogo },
+  { name: 'Wostok', logo: wostokLogo },
 ];
 
 const Clients: React.FC = () => {
