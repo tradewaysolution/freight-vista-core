@@ -64,7 +64,7 @@ export const translations: Translations = {
   
   // Clients
   'clients.label': { en: 'Trusted By', ua: 'Нам довіряють' },
-  'clients.title': { en: 'Our Partners', ua: 'Наші партнери' },
+  'clients.title': { en: 'Brands We Work With', ua: 'Бренди з якими ми працюємо' },
   'clients.subtitle': { en: 'Partnering with leading alcohol brands and distributors', ua: 'Співпрацюємо з провідними алкогольними брендами та дистриб\'юторами' },
   
   // Partner Portal
