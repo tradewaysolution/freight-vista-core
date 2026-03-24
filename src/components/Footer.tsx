@@ -36,7 +36,7 @@ const Footer: React.FC = () => {
     { 
       icon: <Send className="h-4 w-4" />, 
       label: 'Telegram', 
-      href: 'https://t.me/tradewaysolution' 
+      href: 'https://t.me/+380914819192' 
     },
   ];
 
