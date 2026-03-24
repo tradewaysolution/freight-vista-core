@@ -19,7 +19,7 @@ const FloatingContactButtons: React.FC = () => {
     {
       name: 'Telegram',
       icon: <Send className="h-5 w-5" />,
-      href: 'https://t.me/tradewaysolution',
+      href: 'https://t.me/+380914819192',
       color: 'bg-blue-500 hover:bg-blue-600',
       label: language === 'ua' ? 'Написати в Telegram' : 'Message on Telegram',
     },
