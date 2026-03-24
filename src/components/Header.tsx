@@ -86,7 +86,7 @@ const Header: React.FC = () => {
               </button>
             </div>
             <a
-              href="https://t.me/tradewaysolution"
+href="https://t.me/+380914819192"
               target="_blank"
               rel="noopener noreferrer"
               className={`p-2 rounded-md transition-all duration-200 hover:bg-primary/10 ${
