@@ -10,13 +10,6 @@ const FloatingContactButtons: React.FC = () => {
 
   const contactOptions = [
     {
-      name: 'Viber',
-      icon: <Phone className="h-5 w-5" />,
-      href: `viber://chat?number=%2B${PHONE_NUMBER}`,
-      color: 'bg-purple-500 hover:bg-purple-600',
-      label: language === 'ua' ? 'Написати в Viber' : 'Message on Viber',
-    },
-    {
       name: 'Telegram',
       icon: <Send className="h-5 w-5" />,
       href: 'https://t.me/+380914819192',
