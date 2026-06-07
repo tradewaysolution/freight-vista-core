@@ -32,6 +32,8 @@ const clients: Client[] = [
   { name: "McConnell's Irish Whisky", logo: mcconnellsLogo },
   { name: 'Fercullen Irish Whiskey', logo: fercullenLogo },
   { name: 'Wostok', logo: wostokLogo },
+  { name: 'The Gospel Whiskey', logo: gospelWhiskeyLogo },
+
 ];
 
 const Clients: React.FC = () => {
