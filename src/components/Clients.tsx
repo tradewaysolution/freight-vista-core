@@ -15,6 +15,9 @@ import clubMateLogo from '@/assets/clients/club-mate-logo.png';
 import mcconnellsLogo from '@/assets/clients/mcconnells-logo.jpg';
 import fercullenLogo from '@/assets/clients/fercullen-logo.jpg';
 import wostokLogo from '@/assets/clients/wostok-logo.png';
+import gospelWhiskeyLogo from '@/assets/clients/the-gospel-whiskey-logo.jpg';
+
+
 
 interface Client {
   name: string;
