@@ -1,5 +1,4 @@
 import React from 'react';
-import logoAsset from '@/assets/tradeway-logo.png.asset.json';
 
 interface LogoProps {
   className?: string;
@@ -7,14 +6,28 @@ interface LogoProps {
 }
 
 const Logo: React.FC<LogoProps> = ({ className = '', variant = 'dark' }) => {
+  const textColor = variant === 'light' ? 'fill-white' : 'fill-foreground';
+  const accentColor = 'fill-primary';
+
   return (
-    <img
-      src={logoAsset.url}
-      alt="TradeWay Solution"
-      className={`h-9 w-auto ${variant === 'light' ? 'brightness-0 invert' : ''} ${className}`}
-      loading="eager"
-      decoding="async"
-    />
+    <svg
+      viewBox="0 0 240 40"
+      className={`h-8 w-auto ${className}`}
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g>
+        <circle cx="20" cy="20" r="16" fill="none" stroke="hsl(217, 91%, 60%)" strokeWidth="2" opacity="0.3" />
+        <path d="M8 20 L20 8 L32 20 L20 14 Z" className={accentColor} />
+        <path d="M12 24 L20 32 L28 24 L20 28 Z" className={accentColor} opacity="0.6" />
+        <circle cx="20" cy="20" r="3" className={accentColor} />
+      </g>
+      <text x="46" y="26" className={textColor} style={{ fontFamily: 'Inter, sans-serif', fontSize: '18px', fontWeight: 700, letterSpacing: '-0.02em' }}>
+        TradeWay
+      </text>
+      <text x="142" y="26" className="fill-primary" style={{ fontFamily: 'Inter, sans-serif', fontSize: '18px', fontWeight: 300, letterSpacing: '-0.02em' }}>
+        Solution
+      </text>
+    </svg>
   );
 };
 
