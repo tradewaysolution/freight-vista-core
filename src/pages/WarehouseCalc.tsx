@@ -37,12 +37,19 @@ const WarehouseCalc: React.FC = () => {
   }, []);
 
   const r = useMemo(() => {
-    const e = num(excise), l = num(labels), p = num(pallets), d = num(days);
+    const e = num(excise), g = Math.min(num(gift), e), reg = e - g;
+    const l = num(labels), p = num(pallets), d = num(days);
     const lines: { name: string; qty: number; unit: number; sum: number; tier?: string }[] = [];
     if (e > 0) {
       const t = tier(e);
-      const unit = [0.3, 0.2, 0.16][t] + (indiv ? 0.15 : 0);
-      lines.push({ name: 'Акцизні марки' + (indiv ? ' (інд./дерев. упаковка)' : ''), qty: e, unit, sum: e * unit, tier: tierLabel[t] });
+      const base = [0.3, 0.2, 0.16][t];
+      if (reg > 0) {
+        lines.push({ name: 'Акцизна марка', qty: reg, unit: base, sum: reg * base, tier: tierLabel[t] });
+      }
+      if (g > 0) {
+        const unit = base + 0.15;
+        lines.push({ name: 'Акцизна марка, подарункова упаковка', qty: g, unit, sum: g * unit, tier: tierLabel[t] });
+      }
     }
     if (l > 0) {
       const t = tier(l);
@@ -62,7 +69,7 @@ const WarehouseCalc: React.FC = () => {
     const billDays = Math.max(0, d - 7);
     const storage = p * billDays * 0.5;
     return { lines, marking, minApplied, storage, p, billDays, total: marking + storage };
-  }, [excise, labels, pallets, days, indiv, print]);
+  }, [excise, gift, labels, pallets, days, print]);
 
   const field = (id: string, label: string, v: string, set: (s: string) => void) => (
     <div className="space-y-1.5">
