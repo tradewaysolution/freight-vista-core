@@ -10,6 +10,7 @@ import ExciseService from "./pages/ExciseService";
 import BondedWarehouse from "./pages/BondedWarehouse";
 import CrossBorderFreight from "./pages/CrossBorderFreight";
 import NotFound from "./pages/NotFound";
+import WarehouseCalc from "./pages/WarehouseCalc";
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ const App = () => (
             <Route path="/services/excise-marking" element={<ExciseService />} />
             <Route path="/services/bonded-warehousing" element={<BondedWarehouse />} />
             <Route path="/services/cross-border-freight" element={<CrossBorderFreight />} />
+            <Route path="/calc-tw9k4p" element={<WarehouseCalc />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
