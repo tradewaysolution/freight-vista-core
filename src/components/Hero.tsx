@@ -2,6 +2,11 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
+import truckLoading from '@/assets/hero/truck-loading.jpg';
+import bondedWarehouse from '@/assets/hero/bonded-warehouse.jpg';
+import exciseStamping from '@/assets/hero/excise-stamping.jpg';
+
+const heroSlides = [truckLoading, bondedWarehouse, exciseStamping];
 
 const Hero: React.FC = () => {
   const { t, language } = useLanguage();
@@ -28,22 +33,21 @@ const Hero: React.FC = () => {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Video Background */}
+      {/* Slideshow Background */}
       <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="w-full h-full object-cover"
-          poster="https://images.pexels.com/videos/17899033/pexels-photo-17899033.jpeg"
-          aria-label={t('alt.hero.video')}
-        >
-          <source 
-            src="https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4" 
-            type="video/mp4" 
+        {heroSlides.map((slide, index) => (
+          <img
+            key={slide}
+            src={slide}
+            alt=""
+            aria-hidden="true"
+            width={1920}
+            height={1080}
+            loading={index === 0 ? 'eager' : 'lazy'}
+            fetchPriority={index === 0 ? 'high' : 'auto'}
+            className={`hero-slide hero-slide-${index + 1}`}
           />
-        </video>
+        ))}
         <div className="absolute inset-0 bg-black/50" />
         <div 
           className="absolute inset-0 opacity-10"
