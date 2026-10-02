@@ -34,8 +34,8 @@ export const translations: Translations = {
   'services.title': { en: 'Core Services', ua: 'Основні послуги' },
   'services.subtitle': { en: 'End-to-end alcohol logistics and freight forwarding between Europe, Poland, and Ukraine', ua: 'Комплексна логістика алкоголю та міжнародні перевезення між Європою, Польщею та Україною' },
   
-  'services.excise.title': { en: 'Excise Marking & Back-Labeling', ua: 'Акцизне маркування та контрэтикетирование' },
-  'services.excise.desc': { en: 'High-precision excise marking for alcohol with customer-provided stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне акцизне маркування алкоголю наданими клієнтом марками, включаючи нові DataMatrix акцизні марки 2026. Друк та нанесення контрэтикеток відповідно до вимог (переклад/склад).' },
+  'services.excise.title': { en: 'Excise Marking & Back-Labeling', ua: 'Акцизне маркування та нанесення контретикеток' },
+  'services.excise.desc': { en: 'High-precision excise marking for alcohol with customer-provided stamps, including new 2026 DataMatrix digital codes. Printing and application of compliant back-labels (translation/ingredients).', ua: 'Високоточне акцизне маркування алкоголю наданими клієнтом марками, включаючи нові DataMatrix акцизні марки 2026. Друк та нанесення контретикеток відповідно до вимог (переклад/склад).' },
   
   'services.warehouse.title': { en: 'Bonded Warehousing', ua: 'Митне складування' },
   'services.warehouse.desc': { en: 'Bonded warehouse in Poland for alcohol storage and consolidation. Secure palletizing and cargo handling under customs control for alcohol import logistics.', ua: 'Митне складування алкоголю в Польщі — зберігання та консолідація. Безпечна палетизація та обробка вантажів під митним контролем для імпорту алкоголю з Європи.' },
@@ -105,9 +105,9 @@ export const translations: Translations = {
 
   // Excise Service Page
   'excise.page.title': { en: 'Excise Marking & Back-Labeling', ua: 'Акцизне Маркування та Контрэтикетирование' },
-  'excise.page.desc': { en: 'Professional excise stamp application and back-label printing for alcohol importers. We handle the entire process at our bonded warehouse in Poland.', ua: 'Професійне нанесення акцизних марок та друк контрэтикеток для імпортерів алкоголю. Виконуємо весь процес на митному складі в Польщі.' },
+  'excise.page.desc': { en: 'Professional excise stamp application and back-label printing for alcohol importers. We handle the entire process at our bonded warehouse in Poland.', ua: 'Професійне нанесення акцизних марок та друк контретикеток для імпортерів алкоголю. Виконуємо весь процес на митному складі в Польщі.' },
   'excise.page.what.title': { en: 'What we do', ua: 'Що ми робимо' },
-  'excise.page.what.1': { en: 'Printing of back-labels (ingredients, translation, compliance)', ua: 'Друк контрэтикеток (склад, переклад, відповідність)' },
+  'excise.page.what.1': { en: 'Printing of back-labels (ingredients, translation, compliance)', ua: 'Друк контретикеток (склад, переклад, відповідність)' },
   'excise.page.what.2': { en: 'Import processing of customer-provided excise stamps', ua: 'Оформлення імпорту наданих клієнтом акцизних марок' },
   'excise.page.what.3': { en: 'Precise application of excise stamps on every bottle', ua: 'Точне нанесення акцизних марок на кожну пляшку' },
   'excise.page.what.4': { en: 'Application of new 2026 DataMatrix digital excise codes', ua: 'Нанесення нових цифрових акцизних кодів DataMatrix 2026' },
@@ -115,7 +115,7 @@ export const translations: Translations = {
   'excise.page.how.title': { en: 'How it works', ua: 'Як це працює' },
   'excise.page.how.1': { en: 'You export excise stamps to our warehouse in Poland', ua: 'Ви експортуєте акцизні марки на наш склад у Польщі' },
   'excise.page.how.2': { en: 'We process import documentation', ua: 'Ми оформлюємо імпортну документацію' },
-  'excise.page.how.3': { en: 'We print and apply back-labels', ua: 'Друкуємо та наносимо контрэтикетки' },
+  'excise.page.how.3': { en: 'We print and apply back-labels', ua: 'Друкуємо та наносимо контретикетки' },
   'excise.page.how.4': { en: 'We apply excise stamps on every bottle', ua: 'Наносимо акцизні марки на кожну пляшку' },
   'excise.page.how.5': { en: 'Cargo is ready for shipment to Ukraine', ua: 'Вантаж готовий до відправки в Україну' },
   'excise.page.pricing.title': { en: 'Pricing', ua: 'Ціна' },
