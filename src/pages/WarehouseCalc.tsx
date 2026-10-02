@@ -96,15 +96,16 @@ const WarehouseCalc: React.FC = () => {
         <div className="bg-card rounded-lg border border-border p-5 md:p-6 shadow-card space-y-5">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {field('excise', 'Акцизні марки (пляшок)', excise, setExcise)}
+            <div className="space-y-1.5">
+              <Label htmlFor="gift">З них подарункових</Label>
+              <Input id="gift" type="number" inputMode="numeric" min={0} value={gift} onChange={(e) => setGift(e.target.value)} placeholder="0" />
+              <p className="text-xs text-muted-foreground">Індивідуальна або дерев'яна упаковка</p>
+            </div>
             {field('labels', 'Контретикетки (пляшок)', labels, setLabels)}
             {field('pallets', 'Палет', pallets, setPallets)}
             {field('days', 'Днів зберігання', days, setDays)}
           </div>
           <div className="space-y-3">
-            <label className="flex items-center gap-2 cursor-pointer">
-              <Checkbox checked={indiv} onCheckedChange={(c) => setIndiv(c === true)} />
-              <span className="text-sm">Індивідуальна або дерев'яна упаковка</span>
-            </label>
             <label className="flex items-center gap-2 cursor-pointer">
               <Checkbox checked={print} onCheckedChange={(c) => setPrint(c === true)} />
               <span className="text-sm">Друк контретикеток на нашій стороні</span>
