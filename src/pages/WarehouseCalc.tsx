@@ -20,10 +20,10 @@ const num = (s: string) => Math.max(0, Math.floor(Number(s) || 0));
 
 const WarehouseCalc: React.FC = () => {
   const [excise, setExcise] = useState('');
+  const [gift, setGift] = useState('');
   const [labels, setLabels] = useState('');
   const [pallets, setPallets] = useState('');
   const [days, setDays] = useState('');
-  const [indiv, setIndiv] = useState(false);
   const [print, setPrint] = useState(true);
 
   useEffect(() => {
@@ -37,12 +37,19 @@ const WarehouseCalc: React.FC = () => {
   }, []);
 
   const r = useMemo(() => {
-    const e = num(excise), l = num(labels), p = num(pallets), d = num(days);
+    const e = num(excise), g = Math.min(num(gift), e), reg = e - g;
+    const l = num(labels), p = num(pallets), d = num(days);
     const lines: { name: string; qty: number; unit: number; sum: number; tier?: string }[] = [];
     if (e > 0) {
       const t = tier(e);
-      const unit = [0.3, 0.2, 0.16][t] + (indiv ? 0.15 : 0);
-      lines.push({ name: 'Акцизні марки' + (indiv ? ' (інд./дерев. упаковка)' : ''), qty: e, unit, sum: e * unit, tier: tierLabel[t] });
+      const base = [0.3, 0.2, 0.16][t];
+      if (reg > 0) {
+        lines.push({ name: 'Акцизна марка', qty: reg, unit: base, sum: reg * base, tier: tierLabel[t] });
+      }
+      if (g > 0) {
+        const unit = base + 0.15;
+        lines.push({ name: 'Акцизна марка, подарункова упаковка', qty: g, unit, sum: g * unit, tier: tierLabel[t] });
+      }
     }
     if (l > 0) {
       const t = tier(l);
@@ -62,7 +69,7 @@ const WarehouseCalc: React.FC = () => {
     const billDays = Math.max(0, d - 7);
     const storage = p * billDays * 0.5;
     return { lines, marking, minApplied, storage, p, billDays, total: marking + storage };
-  }, [excise, labels, pallets, days, indiv, print]);
+  }, [excise, gift, labels, pallets, days, print]);
 
   const field = (id: string, label: string, v: string, set: (s: string) => void) => (
     <div className="space-y-1.5">
@@ -89,15 +96,16 @@ const WarehouseCalc: React.FC = () => {
         <div className="bg-card rounded-lg border border-border p-5 md:p-6 shadow-card space-y-5">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {field('excise', 'Акцизні марки (пляшок)', excise, setExcise)}
+            <div className="space-y-1.5">
+              <Label htmlFor="gift">З них подарункових</Label>
+              <Input id="gift" type="number" inputMode="numeric" min={0} value={gift} onChange={(e) => setGift(e.target.value)} placeholder="0" />
+              <p className="text-xs text-muted-foreground">Індивідуальна або дерев'яна упаковка</p>
+            </div>
             {field('labels', 'Контретикетки (пляшок)', labels, setLabels)}
             {field('pallets', 'Палет', pallets, setPallets)}
             {field('days', 'Днів зберігання', days, setDays)}
           </div>
           <div className="space-y-3">
-            <label className="flex items-center gap-2 cursor-pointer">
-              <Checkbox checked={indiv} onCheckedChange={(c) => setIndiv(c === true)} />
-              <span className="text-sm">Індивідуальна або дерев'яна упаковка</span>
-            </label>
             <label className="flex items-center gap-2 cursor-pointer">
               <Checkbox checked={print} onCheckedChange={(c) => setPrint(c === true)} />
               <span className="text-sm">Друк контретикеток на нашій стороні</span>
