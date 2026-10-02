@@ -20,10 +20,10 @@ const num = (s: string) => Math.max(0, Math.floor(Number(s) || 0));
 
 const WarehouseCalc: React.FC = () => {
   const [excise, setExcise] = useState('');
+  const [gift, setGift] = useState('');
   const [labels, setLabels] = useState('');
   const [pallets, setPallets] = useState('');
   const [days, setDays] = useState('');
-  const [indiv, setIndiv] = useState(false);
   const [print, setPrint] = useState(true);
 
   useEffect(() => {
