@@ -105,8 +105,8 @@ const WarehouseCalc: React.FC = () => {
               <p className="text-xs text-muted-foreground">Індивідуальна або дерев'яна упаковка</p>
             </div>
             {field('labels', 'Контретикетки (пляшок)', labels, setLabels)}
-            {field('pallets', 'Палет', pallets, setPallets)}
-            {field('days', 'Днів зберігання', days, setDays)}
+            {field('pallets', 'Палет', pallets, setPallets, 'Приймання, відвантаження, зберігання')}
+            {field('positions', 'Позицій (артикулів)', positions, setPositions, 'Різних товарів у поставці')}
           </div>
           <div className="space-y-3">
             <label className="flex items-center gap-2 cursor-pointer">
