@@ -151,12 +151,13 @@ const WarehouseCalc: React.FC = () => {
           <div className="pt-2">
             <div className="text-sm text-muted-foreground">Орієнтовно</div>
             <div className="text-4xl font-extrabold text-primary">{fmt(r.total)}</div>
-            <p className="text-sm text-muted-foreground mt-2">Без перевезення та митного оформлення. Повний розрахунок поставки — безкоштовно.</p>
+            <p className="text-sm text-muted-foreground mt-2">Без перевезення, митного оформлення та документів (e-AD, EX). Повний розрахунок поставки — безкоштовно.</p>
             <Button asChild size="lg" className="mt-4 w-full sm:w-auto font-bold">
               <a href="mailto:elnur.yagubov@tradewaysolution.com">Отримати повний розрахунок</a>
             </Button>
           </div>
         </div>
+        <p className="text-xs text-muted-foreground mt-4">Складська обробка — 9,00 € за палету + 3,80 € за позицію.</p>
       </main>
     </div>
   );
