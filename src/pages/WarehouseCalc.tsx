@@ -23,6 +23,7 @@ const WarehouseCalc: React.FC = () => {
   const [gift, setGift] = useState('');
   const [labels, setLabels] = useState('');
   const [pallets, setPallets] = useState('');
+  const [positions, setPositions] = useState('3');
   const [days, setDays] = useState('');
   const [print, setPrint] = useState(true);
 
@@ -38,7 +39,7 @@ const WarehouseCalc: React.FC = () => {
 
   const r = useMemo(() => {
     const e = num(excise), g = Math.min(num(gift), e), reg = e - g;
-    const l = num(labels), p = num(pallets), d = num(days);
+    const l = num(labels), p = num(pallets), pos = num(positions), d = num(days);
     const lines: { name: string; qty: number; unit: number; sum: number; tier?: string }[] = [];
     if (e > 0) {
       const t = tier(e);
@@ -68,13 +69,15 @@ const WarehouseCalc: React.FC = () => {
     const marking = minApplied ? 50 : rawMarking;
     const billDays = Math.max(0, d - 7);
     const storage = p * billDays * 0.5;
-    return { lines, marking, minApplied, storage, p, billDays, total: marking + storage };
-  }, [excise, gift, labels, pallets, days, print]);
+    const handling = (p > 0 || pos > 0) ? p * 9 + pos * 3.8 : 0;
+    return { lines, marking, minApplied, handling, storage, p, pos, billDays, total: handling + marking + storage };
+  }, [excise, gift, labels, pallets, positions, days, print]);
 
-  const field = (id: string, label: string, v: string, set: (s: string) => void) => (
+  const field = (id: string, label: string, v: string, set: (s: string) => void, hint?: string) => (
     <div className="space-y-1.5">
       <Label htmlFor={id}>{label}</Label>
       <Input id={id} type="number" inputMode="numeric" min={0} value={v} onChange={(e) => set(e.target.value)} placeholder="0" />
+      {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
     </div>
   );
 
@@ -102,7 +105,8 @@ const WarehouseCalc: React.FC = () => {
               <p className="text-xs text-muted-foreground">Індивідуальна або дерев'яна упаковка</p>
             </div>
             {field('labels', 'Контретикетки (пляшок)', labels, setLabels)}
-            {field('pallets', 'Палет', pallets, setPallets)}
+            {field('pallets', 'Палет', pallets, setPallets, 'Приймання, відвантаження, зберігання')}
+            {field('positions', 'Позицій (артикулів)', positions, setPositions, 'Різних товарів у поставці')}
             {field('days', 'Днів зберігання', days, setDays)}
           </div>
           <div className="space-y-3">
@@ -126,6 +130,15 @@ const WarehouseCalc: React.FC = () => {
           {r.minApplied && (
             <p className="text-sm text-primary">Мінімальна вартість маркування — 50 € за поставку</p>
           )}
+          {(r.p > 0 || r.pos > 0) && (
+            <div className="flex flex-col sm:flex-row sm:justify-between gap-1 text-sm border-b border-border pb-2">
+              <div>
+                <div className="font-medium">Складська обробка</div>
+                <div className="text-muted-foreground">{fmtQty(r.p)} пал. × 9,00 € + {fmtQty(r.pos)} поз. × 3,80 €</div>
+              </div>
+              <div className="font-semibold">{fmt(r.handling)}</div>
+            </div>
+          )}
           {r.p > 0 && (
             <div className="flex flex-col sm:flex-row sm:justify-between gap-1 text-sm border-b border-border pb-2">
               <div>
@@ -138,12 +151,13 @@ const WarehouseCalc: React.FC = () => {
           <div className="pt-2">
             <div className="text-sm text-muted-foreground">Орієнтовно</div>
             <div className="text-4xl font-extrabold text-primary">{fmt(r.total)}</div>
-            <p className="text-sm text-muted-foreground mt-2">Без перевезення та митного оформлення. Повний розрахунок поставки — безкоштовно.</p>
+            <p className="text-sm text-muted-foreground mt-2">Без перевезення, митного оформлення та документів (e-AD, EX). Повний розрахунок поставки — безкоштовно.</p>
             <Button asChild size="lg" className="mt-4 w-full sm:w-auto font-bold">
               <a href="mailto:elnur.yagubov@tradewaysolution.com">Отримати повний розрахунок</a>
             </Button>
           </div>
         </div>
+        <p className="text-xs text-muted-foreground mt-4">Складська обробка — 9,00 € за палету + 3,80 € за позицію.</p>
       </main>
     </div>
   );
