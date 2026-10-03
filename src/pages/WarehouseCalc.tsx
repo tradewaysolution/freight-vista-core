@@ -107,6 +107,7 @@ const WarehouseCalc: React.FC = () => {
             {field('labels', 'Контретикетки (пляшок)', labels, setLabels)}
             {field('pallets', 'Палет', pallets, setPallets, 'Приймання, відвантаження, зберігання')}
             {field('positions', 'Позицій (артикулів)', positions, setPositions, 'Різних товарів у поставці')}
+            {field('days', 'Днів зберігання', days, setDays)}
           </div>
           <div className="space-y-3">
             <label className="flex items-center gap-2 cursor-pointer">
@@ -128,6 +129,15 @@ const WarehouseCalc: React.FC = () => {
           ))}
           {r.minApplied && (
             <p className="text-sm text-primary">Мінімальна вартість маркування — 50 € за поставку</p>
+          )}
+          {(r.p > 0 || r.pos > 0) && (
+            <div className="flex flex-col sm:flex-row sm:justify-between gap-1 text-sm border-b border-border pb-2">
+              <div>
+                <div className="font-medium">Складська обробка</div>
+                <div className="text-muted-foreground">{fmtQty(r.p)} пал. × 9,00 € + {fmtQty(r.pos)} поз. × 3,80 €</div>
+              </div>
+              <div className="font-semibold">{fmt(r.handling)}</div>
+            </div>
           )}
           {r.p > 0 && (
             <div className="flex flex-col sm:flex-row sm:justify-between gap-1 text-sm border-b border-border pb-2">
