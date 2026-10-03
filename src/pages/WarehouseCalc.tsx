@@ -23,6 +23,7 @@ const WarehouseCalc: React.FC = () => {
   const [gift, setGift] = useState('');
   const [labels, setLabels] = useState('');
   const [pallets, setPallets] = useState('');
+  const [positions, setPositions] = useState('3');
   const [days, setDays] = useState('');
   const [print, setPrint] = useState(true);
 
@@ -38,7 +39,7 @@ const WarehouseCalc: React.FC = () => {
 
   const r = useMemo(() => {
     const e = num(excise), g = Math.min(num(gift), e), reg = e - g;
-    const l = num(labels), p = num(pallets), d = num(days);
+    const l = num(labels), p = num(pallets), pos = num(positions), d = num(days);
     const lines: { name: string; qty: number; unit: number; sum: number; tier?: string }[] = [];
     if (e > 0) {
       const t = tier(e);
