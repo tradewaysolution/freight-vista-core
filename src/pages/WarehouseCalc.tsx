@@ -69,13 +69,15 @@ const WarehouseCalc: React.FC = () => {
     const marking = minApplied ? 50 : rawMarking;
     const billDays = Math.max(0, d - 7);
     const storage = p * billDays * 0.5;
-    return { lines, marking, minApplied, storage, p, billDays, total: marking + storage };
-  }, [excise, gift, labels, pallets, days, print]);
+    const handling = (p > 0 || pos > 0) ? p * 9 + pos * 3.8 : 0;
+    return { lines, marking, minApplied, handling, storage, p, pos, billDays, total: handling + marking + storage };
+  }, [excise, gift, labels, pallets, positions, days, print]);
 
-  const field = (id: string, label: string, v: string, set: (s: string) => void) => (
+  const field = (id: string, label: string, v: string, set: (s: string) => void, hint?: string) => (
     <div className="space-y-1.5">
       <Label htmlFor={id}>{label}</Label>
       <Input id={id} type="number" inputMode="numeric" min={0} value={v} onChange={(e) => set(e.target.value)} placeholder="0" />
+      {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
     </div>
   );
 
