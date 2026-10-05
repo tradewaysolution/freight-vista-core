@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import bottleShipmentImage from '@/assets/hero/bottle-shipment.webp.asset.json';
+import bottlesCratesImage from '@/assets/hero/bottles-crates.webp.asset.json';
 import bottlingLineImage from '@/assets/hero/bottling-line.webp.asset.json';
 import wineStorageImage from '@/assets/hero/wine-storage.webp.asset.json';
 
@@ -10,8 +10,8 @@ const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
 
 const heroSlides = [
   {
-    src: assetUrl(bottleShipmentImage.url),
-    alt: 'Палета з алкогольними пляшками під час складського завантаження',
+    src: assetUrl(bottlesCratesImage.url),
+    alt: 'Палети з алкоголем у дерев’яних ящиках на складі',
     position: 'hero-slide-left',
   },
   {
