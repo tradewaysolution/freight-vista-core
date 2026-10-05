@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import palletAsset from '@/assets/hero/alcohol-bottles-pallet.webp.asset.json';
+import palletAsset from '@/assets/hero/pallet-bottles-hero.webp.asset.json';
 
 const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
 
