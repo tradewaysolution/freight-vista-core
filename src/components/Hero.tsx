@@ -6,19 +6,21 @@ import warehouseImage from '@/assets/hero/warehouse-racks.webp.asset.json';
 import truckImage from '@/assets/hero/truck-loading-stock.webp.asset.json';
 import alcoholPalletsImage from '@/assets/hero/alcohol-pallets.webp.asset.json';
 
+const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
+
 const heroSlides = [
   {
-    src: warehouseImage.url,
+    src: assetUrl(warehouseImage.url),
     alt: 'Митний склад у Польщі з палетами алкоголю',
     position: 'hero-slide-left',
   },
   {
-    src: truckImage.url,
+    src: assetUrl(truckImage.url),
     alt: 'Завантаження вантажівки на складі',
     position: 'hero-slide-center',
   },
   {
-    src: alcoholPalletsImage.url,
+    src: assetUrl(alcoholPalletsImage.url),
     alt: 'Палети з алкоголем, підготовлені до відправки в Україну',
     position: 'hero-slide-center',
   },
