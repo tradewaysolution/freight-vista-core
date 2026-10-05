@@ -2,26 +2,26 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import warehouseImage from '@/assets/hero/warehouse-racks.webp.asset.json';
-import truckImage from '@/assets/hero/truck-loading-stock.webp.asset.json';
-import alcoholPalletsImage from '@/assets/hero/alcohol-pallets.webp.asset.json';
+import bottleShipmentImage from '@/assets/hero/bottle-shipment.webp.asset.json';
+import bottlingLineImage from '@/assets/hero/bottling-line.webp.asset.json';
+import wineStorageImage from '@/assets/hero/wine-storage.webp.asset.json';
 
 const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
 
 const heroSlides = [
   {
-    src: assetUrl(warehouseImage.url),
-    alt: 'Митний склад у Польщі з палетами алкоголю',
+    src: assetUrl(bottleShipmentImage.url),
+    alt: 'Палета з алкогольними пляшками під час складського завантаження',
     position: 'hero-slide-left',
   },
   {
-    src: assetUrl(truckImage.url),
-    alt: 'Завантаження вантажівки на складі',
+    src: assetUrl(bottlingLineImage.url),
+    alt: 'Алкогольні пляшки на виробничій лінії перед відправленням',
     position: 'hero-slide-center',
   },
   {
-    src: assetUrl(alcoholPalletsImage.url),
-    alt: 'Палети з алкоголем, підготовлені до відправки в Україну',
+    src: assetUrl(wineStorageImage.url),
+    alt: 'Пляшки вина на складському зберіганні',
     position: 'hero-slide-center',
   },
 ];
