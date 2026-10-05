@@ -2,26 +2,21 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import truckDockImage from '@/assets/hero/truck-dock.webp.asset.json';
-import kegsPalletImage from '@/assets/hero/kegs-pallet.webp.asset.json';
-import bordeauxBottlesImage from '@/assets/hero/bordeaux-bottles.webp.asset.json';
-
-const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
 
 const heroSlides = [
   {
-    src: assetUrl(truckDockImage.url),
-    alt: 'Європейська фура біля складського дока',
+    src: '/hero/truck-trailers.webp',
+    alt: 'Вантажні напівпричепи на завантажувальному майданчику складу',
     position: 'hero-slide-center',
   },
   {
-    src: assetUrl(kegsPalletImage.url),
-    alt: 'Палета з алкогольними кегами на митному складі',
+    src: '/hero/beer-crates-pallets.webp',
+    alt: 'Палети з ящиками алкогольних напоїв на складі',
     position: 'hero-slide-center',
   },
   {
-    src: assetUrl(bordeauxBottlesImage.url),
-    alt: 'Пляшки вина, підготовлені до відправлення в Україну',
+    src: '/hero/wine-bottles-row.webp',
+    alt: 'Ряди пляшок вина на полиці перед відвантаженням',
     position: 'hero-slide-center',
   },
 ];
