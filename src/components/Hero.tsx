@@ -2,29 +2,9 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import bottleLineAsset from '@/assets/hero/unbranded-bottle-line.webp.asset.json';
-import bottleCratesAsset from '@/assets/hero/bottles-in-shipping-crates.webp.asset.json';
-import bottleStorageAsset from '@/assets/hero/wine-bottles-storage.webp.asset.json';
+import palletAsset from '@/assets/hero/alcohol-bottles-pallet.webp.asset.json';
 
 const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
-
-const heroSlides = [
-  {
-    src: assetUrl(bottleLineAsset.url),
-    alt: 'Ряди пляшок на автоматизованій лінії розливу',
-    position: 'hero-slide-center',
-  },
-  {
-    src: assetUrl(bottleCratesAsset.url),
-    alt: 'Пляшки без етикеток у транспортних ящиках',
-    position: 'hero-slide-center',
-  },
-  {
-    src: assetUrl(bottleStorageAsset.url),
-    alt: 'Ряди винних пляшок на складському зберіганні',
-    position: 'hero-slide-center',
-  },
-];
 
 const Hero: React.FC = () => {
   const { t, language } = useLanguage();
@@ -51,19 +31,16 @@ const Hero: React.FC = () => {
 
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Slideshow Background */}
+      {/* Static Background */}
       <div className="absolute inset-0 z-0">
-        {heroSlides.map((slide, index) => (
-          <img
-            key={slide.src}
-            src={slide.src}
-            alt={slide.alt}
-            className={`hero-slide ${slide.position}`}
-            loading={index === 0 ? 'eager' : 'lazy'}
-            fetchPriority={index === 0 ? 'high' : 'low'}
-            decoding="async"
-          />
-        ))}
+        <img
+          src={assetUrl(palletAsset.url)}
+          alt="Пляшки алкогольної продукції в картонних ящиках на дерев’яній палеті, вигляд зверху"
+          className="absolute inset-0 h-full w-full object-cover object-center"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
+        />
         <div className="absolute inset-0 bg-black/50" />
         <div 
           className="absolute inset-0 opacity-10"

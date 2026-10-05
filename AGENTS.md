@@ -1,1 +1,1 @@
-Use CSS-only hero crossfades with local CDN asset pointers so the first image can preload without JavaScript state.
+Use a single static hero image from a local CDN asset pointer with a matching HTML preload so the selected photo loads promptly without JavaScript state or crossfade transitions.
