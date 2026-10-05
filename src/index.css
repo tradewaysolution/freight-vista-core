@@ -158,15 +158,19 @@
   .hero-slide {
     @apply absolute inset-0 h-full w-full object-cover;
     opacity: 0;
-    animation: heroCrossfade 22.5s ease-in-out infinite;
+    animation: heroCrossfade 18s ease-in-out infinite;
+  }
+
+  .hero-slide:first-child {
+    animation-delay: -1.5s;
   }
 
   .hero-slide:nth-child(2) {
-    animation-delay: 7.5s;
+    animation-delay: 4.5s;
   }
 
   .hero-slide:nth-child(3) {
-    animation-delay: 15s;
+    animation-delay: 10.5s;
   }
 
   .hero-slide-left {
@@ -213,13 +217,13 @@
     opacity: 0;
     transform: scale(1);
   }
-  6.67% {
-    opacity: 1;
-  }
-  26.67% {
+  8.33% {
     opacity: 1;
   }
   33.33% {
+    opacity: 1;
+  }
+  41.67% {
     opacity: 0;
     transform: scale(1.06);
   }
