@@ -2,6 +2,29 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
+import warehouseImage from '@/assets/hero/warehouse-racks.webp.asset.json';
+import truckImage from '@/assets/hero/truck-loading-stock.webp.asset.json';
+import alcoholPalletsImage from '@/assets/hero/alcohol-pallets.webp.asset.json';
+
+const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
+
+const heroSlides = [
+  {
+    src: assetUrl(warehouseImage.url),
+    alt: 'Митний склад у Польщі з палетами алкоголю',
+    position: 'hero-slide-left',
+  },
+  {
+    src: assetUrl(truckImage.url),
+    alt: 'Завантаження вантажівки на складі',
+    position: 'hero-slide-center',
+  },
+  {
+    src: assetUrl(alcoholPalletsImage.url),
+    alt: 'Палети з алкоголем, підготовлені до відправки в Україну',
+    position: 'hero-slide-center',
+  },
+];
 
 const Hero: React.FC = () => {
   const { t, language } = useLanguage();
@@ -30,21 +53,17 @@ const Hero: React.FC = () => {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Slideshow Background */}
       <div className="absolute inset-0 z-0">
-        {/* Video Background */}
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="w-full h-full object-cover"
-          poster="https://images.pexels.com/videos/17899033/pexels-photo-17899033.jpeg"
-          aria-label={t('alt.hero.video')}
-        >
-          <source 
-            src="https://videos.pexels.com/video-files/17899033/17899033-hd_1920_1080_24fps.mp4" 
-            type="video/mp4" 
+        {heroSlides.map((slide, index) => (
+          <img
+            key={slide.src}
+            src={slide.src}
+            alt={slide.alt}
+            className={`hero-slide ${slide.position}`}
+            loading={index === 0 ? 'eager' : 'lazy'}
+            fetchPriority={index === 0 ? 'high' : 'low'}
+            decoding="async"
           />
-        </video>
+        ))}
         <div className="absolute inset-0 bg-black/50" />
         <div 
           className="absolute inset-0 opacity-10"
