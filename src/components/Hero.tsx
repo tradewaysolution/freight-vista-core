@@ -2,26 +2,26 @@ import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from './ui/button';
-import bottlesCratesImage from '@/assets/hero/bottles-crates.webp.asset.json';
-import bottlingLineImage from '@/assets/hero/bottling-line.webp.asset.json';
-import wineStorageImage from '@/assets/hero/wine-storage.webp.asset.json';
+import truckDockImage from '@/assets/hero/truck-dock.webp.asset.json';
+import kegsPalletImage from '@/assets/hero/kegs-pallet.webp.asset.json';
+import bordeauxBottlesImage from '@/assets/hero/bordeaux-bottles.webp.asset.json';
 
 const assetUrl = (path: string) => `https://tradewaysolution.com${path}`;
 
 const heroSlides = [
   {
-    src: assetUrl(bottlesCratesImage.url),
-    alt: 'Палети з алкоголем у дерев’яних ящиках на складі',
-    position: 'hero-slide-left',
-  },
-  {
-    src: assetUrl(bottlingLineImage.url),
-    alt: 'Алкогольні пляшки на виробничій лінії перед відправленням',
+    src: assetUrl(truckDockImage.url),
+    alt: 'Європейська фура біля складського дока',
     position: 'hero-slide-center',
   },
   {
-    src: assetUrl(wineStorageImage.url),
-    alt: 'Пляшки вина на складському зберіганні',
+    src: assetUrl(kegsPalletImage.url),
+    alt: 'Палета з алкогольними кегами на митному складі',
+    position: 'hero-slide-center',
+  },
+  {
+    src: assetUrl(bordeauxBottlesImage.url),
+    alt: 'Пляшки вина, підготовлені до відправлення в Україну',
     position: 'hero-slide-center',
   },
 ];
