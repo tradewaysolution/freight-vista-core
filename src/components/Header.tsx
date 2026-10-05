@@ -54,8 +54,8 @@ const Header: React.FC = () => {
               <a
                 key={item.key}
                 href={item.href}
-                className={`text-sm font-bold transition-colors duration-200 hover:text-primary ${
-                  useSolidHeader ? 'text-foreground' : 'text-white'
+                className={`text-sm font-bold transition-colors duration-200 ${
+                  useSolidHeader ? '!text-foreground hover:!text-primary visited:!text-foreground' : '!text-white hover:!text-white/80 visited:!text-white'
                 }`}
               >
                 {t(item.key)}
