@@ -39,7 +39,10 @@ const Header: React.FC = () => {
           : 'bg-transparent'
       }`}
     >
-      <div className="container-tight">
+      <div
+        className="container-tight"
+        style={useSolidHeader ? undefined : { textShadow: '0 1px 4px rgba(0, 0, 0, 0.6)' }}
+      >
         <div className="flex items-center justify-between h-20">
           <a href="#home" className="flex-shrink-0">
             <Logo variant={useSolidHeader ? 'dark' : 'light'} />
