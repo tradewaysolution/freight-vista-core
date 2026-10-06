@@ -110,7 +110,7 @@ href="https://t.me/+380914819192"
               <span className="ml-1 px-1.5 py-0.5 text-[10px] font-bold bg-primary text-primary-foreground rounded">24/7</span>
             </a>
             <Button
-              className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow font-bold text-sm px-5 [&>a]:text-primary-foreground"
+              className="bg-primary !text-primary-foreground hover:bg-primary/90 hover:!text-primary-foreground visited:!text-primary-foreground shadow-glow font-bold text-sm px-5 [text-shadow:none]"
               size="sm"
               asChild
             >
@@ -171,7 +171,7 @@ href="https://t.me/+380914819192"
                     EN
                   </button>
                 </div>
-                <Button className="bg-primary text-primary-foreground" size="sm" asChild>
+                <Button className="bg-primary !text-primary-foreground hover:!text-primary-foreground visited:!text-primary-foreground [text-shadow:none]" size="sm" asChild>
                   <a href="#contact">{t('hero.cta')}</a>
                 </Button>
               </div>
