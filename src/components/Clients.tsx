@@ -16,6 +16,7 @@ import mcconnellsLogo from '@/assets/clients/mcconnells-logo.jpg';
 import fercullenLogo from '@/assets/clients/fercullen-logo.jpg';
 import wostokLogo from '@/assets/clients/wostok-logo.png';
 import gospelWhiskeyLogo from '@/assets/clients/the-gospel-whiskey-logo.jpg';
+import nortonLogoAsset from '@/assets/clients/norton-logo.png.asset.json';
 
 
 
@@ -33,6 +34,7 @@ const clients: Client[] = [
   { name: 'Fercullen Irish Whiskey', logo: fercullenLogo },
   { name: 'Wostok', logo: wostokLogo },
   { name: 'The Gospel Whiskey', logo: gospelWhiskeyLogo },
+  { name: 'Bodega Norton', logo: nortonLogoAsset.url },
 
 ];
 
