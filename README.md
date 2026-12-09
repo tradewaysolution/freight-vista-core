@@ -1,73 +1,41 @@
-# Welcome to your Lovable project
+# Remix of TradeWay Logistics Design
 
-## Project info
+Build a premium, modern, and minimalist logistics website for "TradeWaySolution". 
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Core Requirements:
+1. Multi-language Support: Implement a language switcher (EN/UA) in the header. All text content should be prepared for two versions: English and Ukrainian.
+2. Visual Aesthetic: Closely emulate the clean, corporate, and high-end professional style of dartlogistic.com. Use a minimalist color palette (e.g., white, deep charcoal, and a professional accent color like royal blue or silver).
+3. Logo: Create a modern minimalist logo for "TradeWayLogistics". It should feature a sleek, geometric icon representing global movement or pathfinding, combined with elegant sans-serif typography.
+4. Hero Section: The first page must start with a high-quality, full-width dynamic video background showing semi-trucks (big rigs) moving on a highway or logistics operations. Add a semi-transparent overlay with a bold heading: "Your Reliable Path in Logistics" (EN) / "Ваш надійний шлях у логістиці" (UA).
+5. Site Structure:
+   - Header: Sticky navigation with Language Switcher, Home, Services, About, and Contact.
+   - Services Section: Interactive cards for Road, Sea, and Air freight, each with professional imagery.
+   - Dynamic Stats: A counter section showing "Years of Experience", "Delivered Goods", etc.
+   - Contact Form: A modern, minimalist form for quote requests.
+   - Footer: Professional layout with social links and contact details in both languages.
+6. Interactivity: Add smooth "reveal" animations on scroll and hover effects for all interactive elements to ensure a premium feel.
 
-## How can I edit this code?
+Technical: Use Tailwind CSS for styling, Lucide icons, and ensure the video background is optimized for fast loading and mobile responsiveness.
 
-There are several ways of editing your application.
+This project was built with [Lovable](https://lovable.dev).
 
-**Use Lovable**
+**Live app**: https://freight-vista-core.lovable.app
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Build with Lovable
 
-Changes made via Lovable will be committed automatically to this repo.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/7914a210-8c29-458b-99c8-910cd2e04fc2).
 
-**Use your preferred IDE**
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Development
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
